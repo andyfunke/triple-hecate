@@ -37,28 +37,28 @@ When a dependency changes, reopen affected judgments rather than restarting the 
 
 Hashes establish integrity and addressability, not semantic truth. Fidelity and correctness must be evaluated. Without verified hashing, temporary identifiers must be marked `UNHASHED`; do not certify an unverified registry.
 
-## Usage
+## How to use the specification
 
-Download [triple_hecate.md](triple_hecate.md), the operational specification. Supply it to an intelligence alongside your problem or artifact. For example:
+Download [triple_hecate.md](triple_hecate.md), the operational specification.
 
-> Apply Triple Hecate to the supplied prompt. Expand it into a sufficient specification, then reduce unnecessary complexity without losing requirements. Maintain the hashkey and receipt registry. Report unresolved obligations and convergence status.
-
-### Tuning results
-
-Run Triple Hecate multiple times, using the previous artifact and registry as the starting point. Invoke expansion or reduction independently, or alternate between them to tune the result. Expand for greater coverage, depth or specificity; contract for concision, simplicity or lower cost without sacrificing required content or correctness.
-
-Specify the desired mode, scope and stopping conditions for each pass. For example: “Expand only,” “Reduce only,” or “Expand, then reduce.” Preserve receipts, identities and prior adjudications; reopen affected work rather than restarting. Repeat only where justified: additional passes are not inherently improvements.
-
-The same document can be used in several ways:
-
-- Paste it into a chat or upload it with the task.
-- Add it to a Claude or ChatGPT project's reference files and instruct the model to apply it.
+- Paste it into a chat or upload it alongside the task.
+- Add it to a Claude or ChatGPT project's reference files.
 - Save it in a repository and reference it from `CLAUDE.md` or `AGENTS.md`.
-- Package it as an Agent Skill using `SKILL.md` and the supporting specification, where the host supports skills.
+- Package it as an Agent Skill using `SKILL.md` and the supporting specification.
 - Implement it as a deterministic or multi-runner execution harness.
 - Execute it manually.
 
-Use real hashing tools and persistent storage where available. A compact ledger can suffice for small tasks; larger tasks require durable registries and snapshots.
+## Expansion and contraction
+
+Run Triple Hecate multiple times, using the previous artifact and registry as the starting point. Invoke expansion or reduction independently, or alternate between them to tune the result. Expand for greater coverage, depth or specificity; contract for concision, simplicity or lower cost without sacrificing required content or correctness.
+
+Specify the desired mode, scope and stopping conditions for each pass. For example:
+
+- “Apply Triple Hecate to this prompt. Expand only.”
+- “Apply Triple Hecate to this artifact. Reduce only.”
+- “Expand into a sufficient specification, then reduce unnecessary complexity without losing requirements.”
+
+Preserve receipts, identities and prior adjudications; reopen affected work rather than restarting.
 
 ## Convergence
 
