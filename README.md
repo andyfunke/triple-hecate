@@ -43,6 +43,12 @@ Download [triple_hecate.md](triple_hecate.md), the operational specification. Su
 
 > Apply Triple Hecate to the supplied prompt. Expand it into a sufficient specification, then reduce unnecessary complexity without losing requirements. Maintain the hashkey and receipt registry. Report unresolved obligations and convergence status.
 
+### Tuning results
+
+Run Triple Hecate multiple times, using the previous artifact and registry as the starting point. Invoke expansion or reduction independently, or alternate between them to tune the result. Expand for greater coverage, depth or specificity; contract for concision, simplicity or lower cost without sacrificing required content or correctness.
+
+Specify the desired mode, scope and stopping conditions for each pass. For example: “Expand only,” “Reduce only,” or “Expand, then reduce.” Preserve receipts, identities and prior adjudications; reopen affected work rather than restarting. Repeat only where justified: additional passes are not inherently improvements.
+
 The same document can be used in several ways:
 
 - Paste it into a chat or upload it with the task.
