@@ -45,7 +45,6 @@ Download [triple_hecate.md](triple_hecate.md), the operational specification.
 - Add it to a Claude or ChatGPT project's reference files.
 - Save it in a repository and reference it from `CLAUDE.md` or `AGENTS.md`.
 - Package it as an Agent Skill using `SKILL.md` and the supporting specification.
-- Implement it as a deterministic or multi-runner execution harness.
 - Execute it manually.
 
 ## Expansion and contraction
