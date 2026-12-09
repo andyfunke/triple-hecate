@@ -1,0 +1,22 @@
+{
+  "name": "triple-hecate",
+  "displayName": "Triple Hecate",
+  "version": "0.2.1",
+  "description": "Bidirectional cascading enumeration and reduction: expansion establishes sufficiency (five invariants, six inference layers, software profile); reduction establishes necessity (elimination, consolidation, reconstruction) against a declared preservation contract and cost. Shared hash-keyed ledger, immutable receipts, explicit convergence.",
+  "author": {
+    "name": "andyfunke",
+    "url": "https://github.com/andyfunke"
+  },
+  "homepage": "https://github.com/andyfunke/triple-hecate",
+  "repository": "https://github.com/andyfunke/triple-hecate",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "reasoning",
+    "methodology",
+    "enumeration",
+    "reduction",
+    "adjudication",
+    "convergence",
+    "receipts"
+  ]
+}

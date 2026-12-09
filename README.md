@@ -44,8 +44,31 @@ Download [triple_hecate.md](triple_hecate.md), the operational specification.
 - Paste it into a chat or upload it alongside the task.
 - Add it to a Claude or ChatGPT project's reference files.
 - Save it in a repository and reference it from `CLAUDE.md` or `AGENTS.md`.
-- Package it as an Agent Skill using `SKILL.md` and the supporting specification.
+- Install it as a Claude plugin or skill (see below).
 - Execute it manually.
+
+### Install as a Claude plugin
+
+This repository is also a Claude plugin and its own marketplace. The skill is in [`skills/triple-hecate/`](skills/triple-hecate/SKILL.md).
+
+**Claude Code**
+
+```bash
+claude plugin marketplace add andyfunke/triple-hecate
+```
+
+```bash
+claude plugin install triple-hecate@triple-hecate
+```
+
+**claude.ai and the Claude desktop app**
+
+Go to **Customize → Plugins → Add → Add marketplace** and enter `andyfunke/triple-hecate`.
+
+The skill bundles a copy of this specification. It adds two rules that matter in practice:
+
+- The tiers are a checklist for reasoning, not the outline of the output.
+- Activation is sparse: exclusions are the normal case.
 
 ## Expansion and contraction
 
@@ -72,4 +95,8 @@ Triple Hecate does not guarantee truth, global minimality or universal convergen
 [Operational doctrine — expansion, reduction, hashing and execution](triple_hecate.md)
 
 [Shakespeare reference — Folger Shakespeare Library](https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/read/)
+
+## Licence
+
+[CC BY 4.0](LICENSE): free to share and adapt, with attribution to andyfunke.
 
