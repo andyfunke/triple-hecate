@@ -1,10 +1,10 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Triple Hecate v0.2 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
+description: Triple Hecate v0.2.1 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
 ---
 
-# Triple Hecate (v0.2)
+# Triple Hecate (v0.2.1)
 
 > And we fairies, that do run
 > By the triple Hecate's team …
@@ -23,7 +23,7 @@ Triple Hecate is a method. It does not guarantee truth or global optimality.
 
 Load only what the task needs. Section numbers (§) refer to the file named in each item.
 
-- `references/triple-hecate-v0.2.md` is the **governing specification**. Where it conflicts with anything else, it wins.
+- `references/triple_hecate.md` is the **governing specification**. Where it conflicts with anything else, it wins.
   - §2 charter
   - §3 expansion tiers
   - §4 reduction tiers
@@ -32,12 +32,12 @@ Load only what the task needs. Section numbers (§) refer to the file named in e
   - §7 status axes and commit gates
   - §9 convergence
   - §10 worked example
-  - §11 deliverable
+  - §11 deliverable and §11.1 output discipline
 - `references/legacy/ecta-spec.md` is the earlier ECTA specification. v0.2 inherits its §7 and §13–16 for identity, the control loop and termination. Consult it for detail that v0.2 summarizes.
 - `references/legacy/three-tier-doctrine.md` is the authoritative source for the **E-T3 software profile**: ten domains, each with a stable `th:` key. Import from it when E-T3 is active, and keep its identifiers.
 - `assets/cell-catalogue.tsv` lists the 300 E-T3 addresses (pillar × layer × domain). It holds addresses only and records no decisions. Use it for planning only. Never reproduce it in the output.
 
-## The grid is for reasoning, not the output
+## The grid is for reasoning, not the output (§11.1)
 
 The tiers, layers and domains are a checklist for the reasoner. **They are never the outline of the deliverable.** The most common way this method fails is matrix-filling. Every unit gets every invariant, layer and domain as a subheading, and every slot gets a sentence whether or not anything belongs there. The result looks rigorous and says little.
 
