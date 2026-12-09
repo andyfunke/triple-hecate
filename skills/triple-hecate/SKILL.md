@@ -1,10 +1,10 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Triple Hecate v0.2.2 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
+description: Triple Hecate v0.2.3 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
 ---
 
-# Triple Hecate (v0.2.2)
+# Triple Hecate (v0.2.3)
 
 > And we fairies, that do run
 > By the triple Hecate's team …
@@ -37,12 +37,15 @@ Load only what the task needs. Section numbers (§) refer to the file named in e
 - `references/legacy/ecta-spec.md` is the earlier ECTA specification. v0.2 inherits its §7 and §13–16 for identity, the control loop and termination. Consult it for detail that v0.2 summarizes.
 - `references/legacy/three-tier-doctrine.md` is the authoritative source for the **E-T3 software profile**: ten domains, each with a stable `th:` key. Import from it when E-T3 is active, and keep its identifiers.
 - `assets/cell-catalogue.tsv` lists the 300 E-T3 addresses (pillar × layer × domain). It holds addresses only and records no decisions. Use it for planning only. Never reproduce it in the output.
+- `scripts/hecate_hash.py` computes keys, revision digests and receipt digests deterministically (§6.1). Use it rather than writing digests by hand.
+
+The legacy documents describe the invariants as unordered. v0.2.3 supersedes that: they run in sequence.
 
 ## The grid is for reasoning, not the output (§11.1)
 
 The tiers, layers and domains are a checklist for the reasoner. **They are never the outline of the deliverable.** The most common way this method fails is matrix-filling. Every unit gets every invariant, layer and domain as a subheading, and every slot gets a sentence whether or not anything belongs there. The result looks rigorous and says little.
 
-**Proportion (§1.1).** Rungs are instruments, not quotas. Rungs and work map many-to-many: one operation can discharge several rungs, and one rung can need many passes. For a given unit, most rungs go unused. The five invariants are conditions the work must satisfy, not five write-ups per unit. Spend effort where uncertainty, consequence or contradiction is greatest. If every rung was applied once to every unit, treat that as an activation defect.
+**Proportion (§1.1).** Rungs are instruments, not quotas. Rungs and work map many-to-many: one operation can discharge several rungs, and one rung can need many passes. For a given unit, most rungs go unused. The five invariants are a sequential pipeline on one artifact (see E-T1 below), not five questions per unit. Spend effort where uncertainty, consequence or contradiction is greatest. If every rung was applied once to every unit, treat that as an activation defect.
 
 These rules are mandatory:
 
@@ -55,7 +58,6 @@ These rules are mandatory:
 7. **Put the ledger after the artifact, never woven through it.** The activation accounting, exclusions with reasons, receipts, and convergence axes go in a short closing appendix, or in a separate file for large runs.
 8. **Don't print keys, digests, rulings or receipt links you didn't compute,** or links that point to files that don't exist.
 9. **Spend caveats once.** State each limitation where it applies. A stream of "X is not Y" disclaimers is noise, not rigor.
-- `scripts/hecate_hash.py` computes keys, revision digests and receipt digests deterministically (§6.1). Use it rather than writing digests by hand.
 
 ## 1. Admit a charter (§2)
 
@@ -84,7 +86,14 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
 
 ### Expansion (§3)
 
-- **E-T1: five invariants, mandatory.** Demarcation, Decomposition, Enumeration, Recursion and Convergence. All five apply at every activated layer.
+- **E-T1: five invariants, mandatory and sequential.** They run in order on one artifact, and each consumes what the previous produced:
+  1. Demarcation bounds the artifact.
+  2. Decomposition divides the bounded artifact.
+  3. Enumeration accounts for what that decomposition contains.
+  4. Recursion reapplies the sequence to the parts that changed or remain open, not to the whole.
+  5. Convergence evaluates the result.
+
+  The product is one progressively processed artifact, not five answers. Never pose, answer or report an invariant as a standalone question. The sequence runs at every activated layer.
 - **E-T2: six layers, selective.** L0 Research, L1 Logical inference, L2 Interpolation, L3 Evaluation, L4 Adjudication and L5 Synthesis.
   - Mark each layer's applicability.
   - Every consequential contribution gets a vertical comparison against the charter and the parent, even when nothing collides with it horizontally.
@@ -101,7 +110,7 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
   - **R3 Reconstruction:** build an alternative architecture against the same contract. The parent gets no special standing.
   - Escalate from R1 to R2 to R3 only when the lower order can't reach a relevant source of complexity *and* the higher order is authorized.
   - After a commit, reopen the lower orders.
-- **R-T2: five invariants.** These govern R-T1 throughout, not as a later pass.
+- **R-T2: five invariants.** These run in the same sequence on the same candidate as E-T1. They govern R-T1 throughout, not as a later pass.
   - Demarcation freezes preservation and cost.
   - Decomposition identifies the removable units.
   - Enumeration accounts for transformations and how they interact.

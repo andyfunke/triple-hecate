@@ -1,6 +1,6 @@
 # Triple Hecate
 ## Bidirectional cascading enumeration and reduction
-Version 0.2.2 — proposed integrated doctrine
+Version 0.2.3 — proposed integrated doctrine
 
 ### 1. Purpose
 Triple Hecate governs bounded reasoning through two complementary modes: expansion establishes sufficiency; reduction establishes necessity relative to a declared preservation contract and permitted transformations. Neither implies the other. The modes share a keyed ledger, immutable receipts, dependency graph, and explicit convergence predicates. This is a methodology, not a guarantee of truth or global optimality.
@@ -10,7 +10,7 @@ Normative terms: MUST denotes a mandatory obligation; SHOULD denotes a default r
 #### 1.1 Proportionate application
 The tiers are instruments, not quotas. Work is driven by the obligations of the problem, and rungs are used where they bite. Coverage is measured against those obligations, never against the number of rungs exercised.
 - **Many-to-many.** The relation between rungs and work is not one-to-one. A single operation MAY discharge several rungs at once. A single rung MAY require many operations or repeated passes. For a given unit, most rungs will legitimately go unused.
-- **Invariants.** The five invariants are mandatory as conditions the work must satisfy at each activated layer. They are not five steps to perform and write up separately for each unit.
+- **Invariants.** The five invariants are mandatory and sequential. Each one processes the output of the one before it, on the same artifact (§3, E-T1). They are not five separate questions to pose and answer per unit.
 - **Uniformity is a defect.** Uniform traversal, meaning every rung applied once to every unit, is evidence of proceduralism, not rigor. Investigate it as a probable activation defect.
 - **Proportion.** Effort concentrates where uncertainty, consequence or contradiction is greatest. Elsewhere it is thin or absent, with a recorded reason where an omission could be mistaken for an oversight.
 
@@ -21,14 +21,23 @@ Distinguish target, evidence, hypothesis, implementation and judgment. Unknowns 
 
 ### 3. Expansion: three tiers
 
-#### E-T1 — Five invariants (mandatory)
+#### E-T1 — Five invariants (mandatory, sequential)
 - Demarcation: define the problem boundary, applicability universe, target, resources and permissible exclusions.
 - Decomposition: identify obligations, units, interfaces and dependencies at the granularity required for evaluation.
 - Enumeration: account for relevant alternatives, work items, predicates and unresolved obligations inside the boundary; justify exclusions.
 - Recursion: reopen affected obligations when findings, assumptions, evidence or dependencies change; inherit unaffected accepted work.
 - Convergence: evaluate explicitly declared acceptance predicates, stop conditions and residuals. Activity and agreement are not convergence.
 
-All five apply at each activated layer. A single track is valid; independent runners are conditional, not mandatory.
+The invariants run in this order on one artifact, and each consumes what the previous produced:
+1. Demarcation bounds the artifact.
+2. Decomposition divides the demarcated artifact.
+3. Enumeration accounts for what that decomposition contains.
+4. Recursion reapplies the sequence to the parts that changed or remain open.
+5. Convergence evaluates the result.
+
+The output is one progressively processed artifact, not five answers. Invariants MUST NOT be posed, answered or reported as independent questions. Recursion re-enters the sequence for the affected parts only; it does not restart it for the whole.
+
+All five apply, in sequence, at each activated layer. A single track is valid; independent runners are conditional, not mandatory.
 
 #### E-T2 — Six inference layers
 | Layer | Operation | Output |
@@ -57,7 +66,7 @@ Activate only when software is the object of reasoning, not when a computer or A
 Escalate selectively when a lower order cannot address a relevant source of complexity and the next order is authorized and justified. An exhausted lower order does not automatically justify higher-order search. After acceptance, reopen affected lower-order opportunities. Intermediate candidates may increase cost inside a bounded exploration branch; accepted reductive commits MUST strictly improve the declared cost ordering and satisfy all required preservation predicates. Preserve the previous effective snapshot until acceptance. Where several costs conflict, use a predeclared ordering or owner decision; do not silently exchange one for another.
 
 #### R-T2 — Five invariants (mandatory)
-Demarcation freezes preservation obligations and cost; decomposition identifies removable units and dependencies; enumeration accounts for admissible transformations and their interactions; recursion reexamines changed dependencies and new opportunities; convergence establishes no further justified reduction in the declared search window. These govern R-T1 throughout, not as a subsequent pass.
+Demarcation freezes preservation obligations and cost; decomposition identifies removable units and dependencies; enumeration accounts for admissible transformations and their interactions; recursion reexamines changed dependencies and new opportunities; convergence establishes no further justified reduction in the declared search window. They run in that order on the same candidate, each consuming the previous one's output, as in E-T1. These govern R-T1 throughout, not as a subsequent pass.
 
 #### R-T3 — Domain-specific constraints (intentionally unspecified)
 The domain supplies preservation predicates, evaluation oracles, transformation permissions, cost units, escalation economics and evidence thresholds. The universal specification supplies no particular domain profile. If the domain is unspecified, only explicitly authorized general-purpose transformations with adequate evaluation may be accepted; otherwise return a blocker or bounded proposal.
@@ -179,4 +188,4 @@ The invariants, layers, operations and domains are obligations on the reasoning,
 - **Caveats.** State each limitation once, where it applies.
 
 ### 12. Provenance and unresolved design decisions
-Expansion architecture and identity/revision conventions inherit the earlier Enumerative Cascading Tier Algorithm (especially sections 7, 13–16) and the established Triple Hecate discussion. Reduction architecture follows the author's correction: all three reductive orders in Tier 1; five invariants in Tier 2; domain-specific Tier 3 intentionally unprovided. Mandatory raw receipt capture, explicit cross-mode correspondence, commit gates and cost comparison formalize the combined design and are proposed additions, not claims of verbatim recovery of an earlier receipt specification. The precise software Tier 3 catalogue should be imported from its existing authoritative artifact when needed; no new reductive domain profile is invented. This document is a usable proposed specification, not a verified implementation or proof of convergence. Version 0.2.1 adds §11.1 after an observed failure in which a run rendered every invariant, layer and domain as a filled slot in the deliverable: 168 of 168 cells activated, templated prompts, slash-tuples, renamed domains and method scaffolding in a product specification. Version 0.2.2 adds §1.1: the same failure also had an execution cause, namely treating each rung of each tier as a one-to-one obligation. Its own next adjudication should test receipt loss, ambiguous identity, merged claims, stale judgments, jointly unsafe deletion, cost tradeoffs, unauthorized charter mutation and premature convergence.
+Expansion architecture and identity/revision conventions inherit the earlier Enumerative Cascading Tier Algorithm (especially sections 7, 13–16) and the established Triple Hecate discussion. Reduction architecture follows the author's correction: all three reductive orders in Tier 1; five invariants in Tier 2; domain-specific Tier 3 intentionally unprovided. Mandatory raw receipt capture, explicit cross-mode correspondence, commit gates and cost comparison formalize the combined design and are proposed additions, not claims of verbatim recovery of an earlier receipt specification. The precise software Tier 3 catalogue should be imported from its existing authoritative artifact when needed; no new reductive domain profile is invented. This document is a usable proposed specification, not a verified implementation or proof of convergence. Version 0.2.1 adds §11.1 after an observed failure in which a run rendered every invariant, layer and domain as a filled slot in the deliverable: 168 of 168 cells activated, templated prompts, slash-tuples, renamed domains and method scaffolding in a product specification. Version 0.2.2 adds §1.1: the same failure also had an execution cause, namely treating each rung of each tier as a one-to-one obligation. Version 0.2.3 makes the order of the five invariants normative. They form a sequential pipeline on one artifact, each consuming the previous output (E-T1). This supersedes the earlier statements that their prose order is not a runtime sequence (three-tier doctrine §1; ECTA §4), which had let runs pose each invariant as an independent question. Those statements remain in their historical records and no longer govern. Its own next adjudication should test receipt loss, ambiguous identity, merged claims, stale judgments, jointly unsafe deletion, cost tradeoffs, unauthorized charter mutation and premature convergence.

@@ -1,7 +1,7 @@
 {
   "name": "triple-hecate",
   "displayName": "Triple Hecate",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Bidirectional cascading enumeration and reduction: expansion establishes sufficiency (five invariants, six inference layers, software profile); reduction establishes necessity (elimination, consolidation, reconstruction) against a declared preservation contract and cost. Shared hash-keyed ledger, immutable receipts, explicit convergence.",
   "author": {
     "name": "andyfunke",
