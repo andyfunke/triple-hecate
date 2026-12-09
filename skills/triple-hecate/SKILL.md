@@ -1,10 +1,10 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Triple Hecate v0.2.1 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
+description: Triple Hecate v0.2.2 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
 ---
 
-# Triple Hecate (v0.2.1)
+# Triple Hecate (v0.2.2)
 
 > And we fairies, that do run
 > By the triple Hecate's team …
@@ -24,6 +24,7 @@ Triple Hecate is a method. It does not guarantee truth or global optimality.
 Load only what the task needs. Section numbers (§) refer to the file named in each item.
 
 - `references/triple_hecate.md` is the **governing specification**. Where it conflicts with anything else, it wins.
+  - §1.1 proportionate application
   - §2 charter
   - §3 expansion tiers
   - §4 reduction tiers
@@ -40,6 +41,8 @@ Load only what the task needs. Section numbers (§) refer to the file named in e
 ## The grid is for reasoning, not the output (§11.1)
 
 The tiers, layers and domains are a checklist for the reasoner. **They are never the outline of the deliverable.** The most common way this method fails is matrix-filling. Every unit gets every invariant, layer and domain as a subheading, and every slot gets a sentence whether or not anything belongs there. The result looks rigorous and says little.
+
+**Proportion (§1.1).** Rungs are instruments, not quotas. Rungs and work map many-to-many: one operation can discharge several rungs, and one rung can need many passes. For a given unit, most rungs go unused. The five invariants are conditions the work must satisfy, not five write-ups per unit. Spend effort where uncertainty, consequence or contradiction is greatest. If every rung was applied once to every unit, treat that as an activation defect.
 
 These rules are mandatory:
 
