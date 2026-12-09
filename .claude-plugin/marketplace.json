@@ -1,0 +1,13 @@
+{
+  "name": "triple-hecate",
+  "owner": {
+    "name": "andyfunke"
+  },
+  "plugins": [
+    {
+      "name": "triple-hecate",
+      "source": "./",
+      "description": "Bidirectional cascading enumeration and reduction for rigorous, auditable reasoning."
+    }
+  ]
+}
