@@ -9,7 +9,7 @@
 
 **Give Triple Hecate a draft and ask what is missing.** It can also simplify the draft when you specify what must survive and what should get cheaper.
 
-[Quick manual](MAN.md) · [Full specification](triple_hecate.md) · [Check a result with Trismegistus](https://github.com/andyfunke/trismegistus)
+[Quick manual](MAN.md) · [Full specification](triple_hecate.md) · [Lower a specification with Trismegistus](https://github.com/andyfunke/trismegistus)
 
 > Triple Hecate this project brief.
 
@@ -103,7 +103,7 @@ Triple Hecate does not guarantee truth, global minimality or universal convergen
 
 ## Working with Trismegistus
 
-Triple Hecate develops an artifact. [Trismegistus](https://github.com/andyfunke/trismegistus) checks what someone can independently recover from that artifact. Both operators run independently. To use them together, pass the original and revised artifacts to Trismegistus with any existing keyed evidence.
+Triple Hecate enhances reasoning. [Trismegistus](https://github.com/andyfunke/trismegistus) lowers software requirements into code and tests. To use both, pass a specification and any keyed evidence to Trismegistus. A builder can return a counterexample that exposes a missing requirement or a faulty decomposition. Each operator works independently.
 
 ## Specification
 
