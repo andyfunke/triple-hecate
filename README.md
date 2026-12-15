@@ -103,7 +103,7 @@ Triple Hecate does not guarantee truth, global minimality or universal convergen
 
 ## Working with Trismegistus
 
-Triple Hecate develops an artifact. [Trismegistus](https://github.com/andyfunke/trismegistus) checks what someone can independently recover from that artifact. Supply both snapshots and the shared ledger. The Trismegistus package includes this specification for combined runs. This package works independently.
+Triple Hecate develops an artifact. [Trismegistus](https://github.com/andyfunke/trismegistus) checks what someone can independently recover from that artifact. Both operators run independently. To use them together, pass the original and revised artifacts to Trismegistus with any existing keyed evidence.
 
 ## Specification
 
