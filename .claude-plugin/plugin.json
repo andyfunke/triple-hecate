@@ -1,8 +1,8 @@
 {
   "name": "triple-hecate",
   "displayName": "Triple Hecate",
-  "version": "0.2.4",
-  "description": "Activate the keyed evidence ledger before every pass. Bidirectional cascading enumeration and reduction: expansion establishes sufficiency (five invariants, six inference layers, software profile); reduction establishes necessity (elimination, consolidation, reconstruction) against a declared preservation contract and cost. Shared hash-keyed ledger, immutable receipts, explicit convergence.",
+  "version": "0.3.0",
+  "description": "Expand with Tiers 1 and 2 by default. Explicitly request contraction or a replaceable Tier 3 corpus profile. Preserve keyed evidence across passes.",
   "author": {
     "name": "andyfunke",
     "url": "https://github.com/andyfunke"

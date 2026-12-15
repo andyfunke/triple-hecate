@@ -7,7 +7,7 @@
     {
       "name": "triple-hecate",
       "source": "./",
-      "description": "Bidirectional cascading enumeration and reduction for rigorous, auditable reasoning."
+      "description": "Expand with Tiers 1 and 2 by default. Explicitly request contraction or a replaceable Tier 3 corpus profile. Preserve keyed evidence across passes."
     }
   ]
 }

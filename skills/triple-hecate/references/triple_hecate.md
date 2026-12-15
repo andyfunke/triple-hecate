@@ -1,8 +1,15 @@
 # Triple Hecate
 ## Bidirectional cascading enumeration and reduction
-Version 0.2.4 — proposed integrated doctrine
+Version 0.3.0 — proposed integrated doctrine
 
-### 0. Hashkey activation
+### 0. Invocation and hashkey activation
+
+**Default invocation = EXPAND, Tiers 1 and 2.** Activate hashkeys first. Tier 1 runs all five invariants in order. Tier 2 is active with selective use of its six inference layers. If no target is available, request the artifact or objective.
+
+- **CONTRACT** (also REDUCE or reduction) requires an explicit request. It runs R-T1 and R-T2. Run both modes only when both are requested, in the requested order. Scope recursion to authorized modes.
+- **Tier 3 requires its own explicit request.** Software subject matter, an installed profile, prior use and a request to contract do not activate it. An unqualified Tier 3 request in expansion selects the supplied software engineering profile for software. For another corpus, resolve a named profile or request one. Never silently apply software categories to unrelated material.
+- Deriving a profile and applying it are separate operations. Record the modes, selected tiers and any profile revision in the charter. Carry evidence across passes without inheriting permission to change modes. These instructions supersede legacy tier selection.
+
 
 **Activate hashkeys before reasoning, including on every restart.** This applies to expansion, lowering, reduction and handoff. Sparse tier selection never switches it off.
 
@@ -17,7 +24,7 @@ A pass can produce a plausible answer without this record. The next pass then ha
 ### 1. Purpose
 Triple Hecate governs bounded reasoning through two complementary modes: expansion establishes sufficiency; reduction establishes necessity relative to a declared preservation contract and permitted transformations. Neither implies the other. The modes share a keyed ledger, immutable receipts, dependency graph, and explicit convergence predicates. This is a methodology, not a guarantee of truth or global optimality.
 
-Normative terms: MUST denotes a mandatory obligation; SHOULD denotes a default requiring justification to depart; MAY denotes a permissible operation. This specification is domain-independent except for the previously established software-only expansion Tier 3. No reductive Tier 3 domain profile is supplied.
+Normative terms: MUST denotes a mandatory obligation; SHOULD denotes a default requiring justification to depart; MAY denotes a permissible operation. Tiers 1 and 2 are domain-independent. Tier 3 is replaceable. The bundled profile covers software engineering expansion.
 
 #### 1.1 Proportionate application
 The tiers are instruments, not quotas. Work is driven by the obligations of the problem, and rungs are used where they bite. Coverage is measured against those obligations, never against the number of rungs exercised.
@@ -30,6 +37,25 @@ The tiers are instruments, not quotas. Work is driven by the obligations of the 
 Before work, freeze an epoch charter with: problem statement; scope and exclusions; source manifest; parent snapshot (if any); correctness predicates and acceptance evidence; authority to accept changes; applicable domain constraints; permissible transformations; finite execution bounds; and stop policy. For reduction also declare preservation obligations and a comparable cost function or ordered cost vector. If no meaningful cost criterion exists, record BLOCKED for that reduction. Do not optimize a proxy without authority. Changes to the charter create a separately authorized epoch, not a silent relaxation of correctness.
 
 Distinguish target, evidence, hypothesis, implementation and judgment. Unknowns remain unknown. A complete account of a missing obligation is not its fulfillment. The output may be prose, a proof, a research corpus, a design, software or another artifact.
+
+#### 2.1 Build a Tier 3 for your corpus
+
+Tier 3 is a replaceable matrix of atomic facts and checks. The supplied expansion profile decomposes software engineering into categories. Modify individual categories or replace the entire matrix. Keep Tiers 1 and 2 unchanged. The corpus may be a collection of interviews, research papers, manuscripts, tests or any bounded body of evidence.
+
+1. **Bound the corpus.** Pin a source manifest, intended use, unit of analysis and acceptance criteria. Reserve representative edge cases for checking the profile.
+2. **EXPAND T1 + T2 with T3 off.** Enumerate distinctions the corpus actually requires. Split compound claims into independently checkable facts. Group them into categories. Link each fact to a source span and record exceptions, conflicts and unknowns.
+3. **Explicitly CONTRACT T1 + T2 with T3 off.** Minimize duplicate checks while preserving coverage, counterexamples and source links. Merge only when the same evidence would decide both checks in every relevant case. Retain aliases and reasons. If contraction was not requested, hand off the expanded draft here.
+4. **Validate and version.** Test the matrix against held-out cases where available. Identify missing distinctions and record limitations. Freeze the profile key, revision, corpus snapshot, supported modes and coverage map. A changed corpus reopens affected rows.
+5. **Invoke Tier 3 by name** in a subsequent pass or an explicitly requested later phase. Pin the selected revision. For contraction, supply the additional R-T3 criteria in §4. Activating a profile never changes the underlying evidence standard.
+
+A useful row contains a stable fact key, category, atomic claim, source reference, applicability condition, check and counterexample. Keep a claim's truth status separate from the fact that a source asserted it.
+
+| Example category | Atomic observation | Evidence to inspect | Distinction to preserve |
+|---|---|---|---|
+| Manuscript layout | A line begins at the left margin. | Folio image and line coordinates | An indented line |
+| Manuscript layout | A line begins a paragraph. | Paragraph marker or documented annotation | A wrapped line at the margin |
+
+These two rows may coincide frequently. A single wrapped line shows why merging them can corrupt a later analysis. Replace the software matrix entirely for this corpus.
 
 ### 3. Expansion: three tiers
 
@@ -63,8 +89,11 @@ All five apply, in sequence, at each activated layer. A single track is valid; i
 
 Account for applicability of each layer; execute selectively. A layer can inherit current evidence or be excluded with justification. No consequential contribution may escape evaluation and disposition merely because no horizontal collision exists. Vertical comparison to the charter and parent is mandatory; horizontal comparison is conditional upon intersecting tracks or constraints. Layers are not a rigid waterfall: an event can reopen the relevant preceding work.
 
-#### E-T3 — Software-specific constraints
-Activate only when software is the object of reasoning, not when a computer or AI is merely used. Enumerate applicability of units, interfaces/dependencies, contracts, state, authority, persistence, resources, recoverability, verification and composition. Use the established software profile to supply concrete checks; freeze intended behavior before bounded changes; distinguish actual production behavior from intended behavior; verify the actual execution path. Five pillars × six layers × ten domains gives 300 possible addresses, not 300 compulsory calls. Retain the original profile's identifiers if imported. This overview does not supersede a more precise existing software profile.
+#### E-T3 — Optional corpus profile
+
+Only on explicit Tier 3 invocation, apply the selected profile (§2.1). Use its own categories and atomic facts. The following coverage and counts apply only to the bundled software engineering profile.
+
+The ten software categories are Identity, Topology, Contracts, State, Authority, Persistence, Resources, Recoverability, Verification and Composition. Enumerate applicability of units, interfaces/dependencies, contracts, state, authority, persistence, resources, recoverability, verification and composition. Use the established software profile to supply concrete checks; freeze intended behavior before bounded changes; distinguish actual production behavior from intended behavior; verify the actual execution path. Five pillars × six layers × ten domains gives 300 possible addresses, not 300 compulsory calls. Retain the original profile's identifiers if imported. This overview does not supersede a more precise existing software profile.
 
 ### 4. Reduction: three tiers
 
@@ -80,7 +109,9 @@ Escalate selectively when a lower order cannot address a relevant source of comp
 #### R-T2 — Five invariants (mandatory)
 Demarcation freezes preservation obligations and cost; decomposition identifies removable units and dependencies; enumeration accounts for admissible transformations and their interactions; recursion reexamines changed dependencies and new opportunities; convergence establishes no further justified reduction in the declared search window. They run in that order on the same candidate, each consuming the previous one's output, as in E-T1. These govern R-T1 throughout, not as a subsequent pass.
 
-#### R-T3 — Domain-specific constraints (intentionally unspecified)
+#### R-T3 — Explicitly selected preservation profile
+
+Only on explicit invocation, use a profile declared for contraction. No ready-made reductive profile is bundled. If requested but missing, report the gap before applying it.
 The domain supplies preservation predicates, evaluation oracles, transformation permissions, cost units, escalation economics and evidence thresholds. The universal specification supplies no particular domain profile. If the domain is unspecified, only explicitly authorized general-purpose transformations with adequate evaluation may be accepted; otherwise return a blocker or bounded proposal.
 
 ### 5. Shared execution protocol
@@ -94,7 +125,7 @@ The domain supplies preservation predicates, evaluation oracles, transformation 
 8. Traverse reverse dependencies and negative search watches; reopen invalidated judgments. Recheck joint composition. Repeat only on the remaining justified gap, within bounds.
 9. Declare the stop and freeze the handoff with manifests, residuals and next smallest sufficient commission.
 
-The modes may alternate. Expansion may create redundancy; reduction may reveal a previously unknown obligation. A reduction that exposes a missing required predicate cannot be committed as successful reduction. Return to expansion or explicitly authorize a new epoch if the contract itself is deficient. Maintain distinct candidate and effective states. Do not allow either mode to redefine its own acceptance criteria.
+The modes may alternate only as authorized in §0. Expansion may create redundancy; reduction may reveal a previously unknown obligation. A reduction that exposes a missing required predicate cannot be committed as successful reduction. If expansion is authorized, return to it. Otherwise report the gap and propose an expansion pass. A deficient contract requires a separately authorized epoch. Maintain distinct candidate and effective states. Do not allow either mode to redefine its own acceptance criteria.
 
 ### 6. Hashkey doctrine — mandatory operational substrate
 Hashkeys implement demarcation, addressability, receipt correspondence, recursion and incremental reuse. They are not decorative citations, hashes of headings, or evidence of semantic correctness. Every consequential source clause, obligation, candidate, constituent, commission, receipt, encounter, predicate, evaluation, ruling, residual, relationship and snapshot MUST have a stable address and immutable revision. Fine-grained prose may be indexed by a source span rather than duplicated. Scope determines granularity; do not confuse volume of hashed text with completeness.
@@ -202,7 +233,9 @@ Before an effective commit, verify: all relevant receipts are present or explici
 ledger = open_named_parent_or_initialize_fresh(charter)
 capture_inputs_before_interpretation(ledger, sources)
 record_activation_and_verify_inherited_index(ledger)
-parent = admit_and_freeze(charter, sources, ledger)
+plan = resolve_explicit_requests_or_default_expand_T1_T2(charter)
+parent = admit_and_freeze(charter, sources, ledger, plan)
+# Run the loop for each authorized mode in order, with its selected profile only.
 while budget_allows():
     gap = current_gap(parent, mode, charter)
     if no_justified_work(gap): break
@@ -246,8 +279,14 @@ The invariants, layers, operations and domains are obligations on the reasoning,
 - **Keys and links.** Keys, digests, rulings and receipt links MUST NOT appear unless they were computed or verified.
 - **Caveats.** State each limitation once, where it applies.
 
+### 11.2 Interoperate with Trismegistus
+
+When requested, freeze the before and after snapshots. Pass the original obligations, candidate, source receipts, unresolved items and predicate revisions to the comparison operator. Only its coordinator sees the full crosswalk before independent reconstruction. Import findings under their original keys. Reopen affected nodes under §0 and check the changed boundary again. A successful comparison does not authorize contraction or Tier 3.
+
 ### 12. Provenance and unresolved design decisions
 Expansion architecture and identity/revision conventions inherit the earlier Enumerative Cascading Tier Algorithm (especially sections 7, 13–16) and the established Triple Hecate discussion. Reduction architecture follows the author's correction: all three reductive orders in Tier 1; five invariants in Tier 2; domain-specific Tier 3 intentionally unprovided. Mandatory raw receipt capture, explicit cross-mode correspondence, commit gates and cost comparison formalize the combined design and are proposed additions, not claims of verbatim recovery of an earlier receipt specification. The precise software Tier 3 catalogue should be imported from its existing authoritative artifact when needed; no new reductive domain profile is invented. This document is a usable proposed specification, not a verified implementation or proof of convergence. Version 0.2.1 adds §11.1 after an observed failure in which a run rendered every invariant, layer and domain as a filled slot in the deliverable: 168 of 168 cells activated, templated prompts, slash-tuples, renamed domains and method scaffolding in a product specification. Version 0.2.2 adds §1.1: the same failure also had an execution cause, namely treating each rung of each tier as a one-to-one obligation. Version 0.2.3 makes the order of the five invariants normative. They form a sequential pipeline on one artifact, each consuming the previous output (E-T1). This supersedes the earlier statements that their prose order is not a runtime sequence (three-tier doctrine §1; ECTA §4), which had let runs pose each invariant as an independent question. Those statements remain in their historical records and no longer govern. Its own next adjudication should test receipt loss, ambiguous identity, merged claims, stale judgments, jointly unsafe deletion, cost tradeoffs, unauthorized charter mutation and premature convergence.
 
 
 Version 0.2.4 makes hashkey activation explicit at entry, resumption and handoff. It adds a round-trip lookup gate and an example of evidence preserved across lowering and reduction. The identity scheme is unchanged.
+
+Version 0.3.0 establishes default expansion with Tiers 1 and 2, separate opt-ins for contraction and Tier 3, and corpus-specific profile derivation. This supersedes older activation guidance, including §4.1 of the legacy three-tier doctrine. The software categories and imported keys retain their identities.

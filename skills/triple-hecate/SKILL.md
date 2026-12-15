@@ -1,10 +1,16 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Triple Hecate v0.2.4 requires hashkey activation before every pass. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
+description: Use when the user requests Triple Hecate, Hecate or ECTA, or explicitly asks for its expansion, reduction or profile derivation method. Activate hashkeys first. Default to EXPAND Tiers 1 and 2. CONTRACT and Tier 3 each require explicit invocation. Supports replaceable corpus profiles and Trismegistus handoffs.
 ---
 
-# Triple Hecate (v0.2.4)
+# Triple Hecate (v0.3.0)
+
+**Default invocation = EXPAND, Tiers 1 and 2.** Activate hashkeys first. Tier 1 runs all five invariants in order. Tier 2 is active with selective use of its six inference layers. If no target is available, request the artifact or objective.
+
+- **CONTRACT** (also REDUCE or reduction) requires an explicit request. It runs R-T1 and R-T2. Run both modes only when both are requested, in the requested order. Scope recursion to authorized modes.
+- **Tier 3 requires its own explicit request.** Software subject matter, an installed profile, prior use and a request to contract do not activate it. An unqualified Tier 3 request in expansion selects the supplied software engineering profile for software. For another corpus, resolve a named profile or request one. Never silently apply software categories to unrelated material.
+- Deriving a profile and applying it are separate operations. Record the modes, selected tiers and any profile revision in the charter. Carry evidence across passes without inheriting permission to change modes. These instructions supersede legacy tier selection.
 
 ## First action on every invocation (§0)
 
@@ -27,7 +33,7 @@ The method has two modes, and they share one ledger:
 - **Expansion establishes sufficiency.** Is everything required present, supported and current?
 - **Reduction establishes necessity.** Can anything be removed, merged or rebuilt more cheaply without breaking the preservation contract?
 
-Neither mode implies the other. Expansion can create redundancy. Reduction can expose an obligation nobody knew about, and then it must hand back to expansion.
+Neither mode implies the other. Expansion can create redundancy. Reduction can expose an obligation nobody knew about, and then it must report the gap. Execute expansion only if authorized.
 
 Triple Hecate is a method. It does not guarantee truth or global optimality.
 
@@ -47,11 +53,11 @@ Always apply §§0 and 6. Load other sections as needed. Section numbers (§) re
   - §10 worked example
   - §11 deliverable and §11.1 output discipline
 - `references/legacy/ecta-spec.md` is the earlier ECTA specification. v0.2 inherits its §7 and §13–16 for identity, the control loop and termination. Consult it for detail that v0.2 summarizes.
-- `references/legacy/three-tier-doctrine.md` is the authoritative source for the **E-T3 software profile**: ten domains, each with a stable `th:` key. Import from it when E-T3 is active, and keep its identifiers.
-- `assets/cell-catalogue.tsv` lists the 300 E-T3 addresses (pillar × layer × domain). It holds addresses only and records no decisions. Use it for planning only. Never reproduce it in the output.
+- `references/legacy/three-tier-doctrine.md` is the authoritative source for the **E-T3 software profile**: ten domains, each with a stable `th:` key. Use §3 only for explicitly selected software Tier 3. Keep its identifiers. The current §0 supersedes legacy activation rules.
+- `assets/cell-catalogue.tsv` lists the 300 software-only E-T3 addresses (pillar × layer × domain). It holds addresses only and records no decisions. Use it for planning only. Never reproduce it in the output.
 - `scripts/hecate_hash.py` computes keys, revision digests and receipt digests deterministically (§6.1). Use it rather than writing digests by hand.
 
-The legacy documents describe the invariants as unordered. v0.2.4 supersedes that: they run in sequence.
+The legacy documents describe the invariants as unordered. v0.3.0 supersedes that: they run in sequence.
 
 ## The grid is for reasoning, not the output (§11.1)
 
@@ -96,6 +102,8 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
 
 ## 2. Choose the mode and activate tiers
 
+For corpus customization read §2.1. Explicitly EXPAND then CONTRACT using Tiers 1 and 2 only to derive a versioned matrix of atomic facts and checks. Preserve source links and discriminating exceptions. The resulting matrix may modify or replace the software categories. Apply it only when separately invoked. For comparison handoffs follow §11.2.
+
 ### Expansion (§3)
 
 - **E-T1: five invariants, mandatory and sequential.** They run in order on one artifact, and each consumes what the previous produced:
@@ -109,7 +117,7 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
 - **E-T2: six layers, selective.** L0 Research, L1 Logical inference, L2 Interpolation, L3 Evaluation, L4 Adjudication and L5 Synthesis.
   - Mark each layer's applicability.
   - Every consequential contribution gets a vertical comparison against the charter and the parent, even when nothing collides with it horizontally.
-- **E-T3: software profile.** Activate it only when software is the *object* of reasoning. Using a computer or an AI to do the work doesn't count.
+- **E-T3: opt-in corpus profile.** Apply only the explicitly invoked profile. Software engineering is the supplied option.
   - Import the ten domains from the legacy doctrine.
   - Freeze the intended behavior before making changes.
   - Verify the actual execution path.
@@ -128,7 +136,7 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
   - Enumeration accounts for transformations and how they interact.
   - Recursion re-examines the changed dependencies.
   - Convergence establishes that no further justified reduction exists within the search window.
-- **R-T3: domain profile.** This is intentionally unspecified. Without one, accept only explicitly authorized general-purpose transformations that have adequate evaluation. Otherwise return a blocker or a bounded proposal. Don't invent a reductive domain profile.
+- **R-T3: opt-in preservation profile.** Require a contraction-capable profile when invoked. Otherwise use the declared contract and authorized, evaluable transformations. No reductive profile is bundled.
 
 **Commit rule for reduction:** exploration branches may temporarily cost more. An *accepted* reductive commit MUST strictly improve the declared cost ordering and pass every preservation predicate. When costs conflict, use the predeclared ordering or ask the owner. Never trade one cost for another without saying so.
 

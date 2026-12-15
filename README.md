@@ -7,11 +7,21 @@
 >
 > — William Shakespeare, *A Midsummer Night’s Dream*, Act V
 
-Triple Hecate is a general-purpose, bidirectional reasoning and artifact compilation algorithm. It systematically expands, evaluates, reconciles and reduces a problem or artifact against explicit conditions of correctness.
+**Give Triple Hecate a draft and ask what is missing.** It can also simplify the draft when you specify what must survive and what should get cheaper.
 
-It can enumerate a prompt, compile research, develop a specification, adjudicate competing proposals, refine an existing artifact or govern software development. Enumeration is one operation, not the entirety of the algorithm.
+[Quick manual](MAN.md) · [Full specification](triple_hecate.md) · [Check a result with Trismegistus](https://github.com/andyfunke/trismegistus)
 
-No particular model, application, programming language or infrastructure is required.
+> Triple Hecate this project brief.
+
+That runs **EXPAND Tiers 1 + 2**, even on software. **CONTRACT** and **Tier 3** each require an explicit request. Hashkeys are always active.
+
+## Make it specific to your corpus
+
+Tier 3 supplies domain-specific checks. The included [software engineering categories](skills/triple-hecate/references/legacy/three-tier-doctrine.md) can be edited or replaced entirely. Build your own matrix from the material you actually work with.
+
+> EXPAND then CONTRACT this manuscript corpus using Triple Hecate Tiers 1 and 2 only. Derive a Tier 3 called Folios. Minimize duplicate checks while preserving every source-backed distinction.
+
+Save the versioned profile. Then ask “EXPAND with Tier 3 Folios on this page.” [See the worked distinction between line starts and paragraph starts](triple_hecate.md#21-build-a-tier-3-for-your-corpus).
 
 ## Start every pass with the hashkey doctrine
 
@@ -36,7 +46,7 @@ Triple Hecate operates in two complementary modes:
 | Research, infer, interpolate, evaluate, adjudicate and synthesize. | Eliminate, consolidate and reconstruct. |
 | Establish sufficiency. | Establish necessity within declared bounds. |
 
-Operations activate selectively; the five invariants do not. Domain-specific constraints apply where appropriate. Reduction must preserve the correctness contract and improve a declared cost criterion. Expansion and reduction can recursively invoke one another.
+Operations activate selectively; the five invariants do not. Apply the Tier 3 matrix only on explicit invocation. Reduction must preserve the correctness contract and improve a declared cost criterion. When both modes are requested, one can reopen work in the other.
 
 ## How to use the specification
 
@@ -90,6 +100,10 @@ A run terminates when the declared acceptance conditions have been satisfied, ju
 The result is an artifact, its evidence and correspondence records, and an explicit account of what remains unresolved.
 
 Triple Hecate does not guarantee truth, global minimality or universal convergence. Its purpose is to make the obligations of reasoning explicit, traceable and recursively actionable.
+
+## Working with Trismegistus
+
+Triple Hecate develops an artifact. [Trismegistus](https://github.com/andyfunke/trismegistus) checks what someone can independently recover from that artifact. Supply both snapshots and the shared ledger. The Trismegistus package includes this specification for combined runs. This package works independently.
 
 ## Specification
 
