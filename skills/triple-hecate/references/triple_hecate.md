@@ -1,6 +1,18 @@
 # Triple Hecate
 ## Bidirectional cascading enumeration and reduction
-Version 0.2.3 — proposed integrated doctrine
+Version 0.2.4 — proposed integrated doctrine
+
+### 0. Hashkey activation
+
+**Activate hashkeys before reasoning, including on every restart.** This applies to expansion, lowering, reduction and handoff. Sparse tier selection never switches it off.
+
+1. **Open the ledger.** For new work, capture the inputs before interpretation and initialize the registry and keyed table of contents. For continued work, load the named snapshot, registry, receipts, rulings and unresolved items. Verify the inherited references before reuse. Record missing history as a gap.
+2. **Make the work searchable.** Repeat each literal key in the ledger's table of contents, its node record and every entry referring to it. Pin the full revision. A receipt keeps its own key and names its subjects in the index. Leave the captured bytes untouched.
+3. **Carry evidence forward.** Record what each transformation retained, changed, merged or dropped, why, and where each obligation now lives. Keep counterexamples and rejected alternatives. Before acceptance, trace from the index to the selected node and its evidence, then back from each receipt to the affected judgments.
+
+Record activation in the ledger with the parent or fresh start, index locator, capture references, verification result and gaps. If hashing is unavailable, use temporary `UNHASHED` identifiers and mark integrity incomplete. Provisional work may continue. Verified acceptance requires successful checks.
+
+A pass can produce a plausible answer without this record. The next pass then has to guess whether a missing detail was deliberately removed or accidentally lost. Section 6 defines the identity scheme and lookup rules.
 
 ### 1. Purpose
 Triple Hecate governs bounded reasoning through two complementary modes: expansion establishes sufficiency; reduction establishes necessity relative to a declared preservation contract and permitted transformations. Neither implies the other. The modes share a keyed ledger, immutable receipts, dependency graph, and explicit convergence predicates. This is a methodology, not a guarantee of truth or global optimality.
@@ -72,7 +84,7 @@ Demarcation freezes preservation obligations and cost; decomposition identifies 
 The domain supplies preservation predicates, evaluation oracles, transformation permissions, cost units, escalation economics and evidence thresholds. The universal specification supplies no particular domain profile. If the domain is unspecified, only explicitly authorized general-purpose transformations with adequate evaluation may be accepted; otherwise return a blocker or bounded proposal.
 
 ### 5. Shared execution protocol
-1. Admit the charter and freeze a parent snapshot. Verify the source and registry digests.
+1. Verify §0 activation, admit the charter and freeze a parent snapshot. Verify the source and registry digests.
 2. Enumerate the remaining gap: unmet expansion obligations or admissible reduction opportunities. Record scope and coverage, including excluded/inherited/deferred/blocked work.
 3. Mint keyed commissions specifying reads, expected outputs, acceptance predicates, budget and runner exposure. Dispatch independent runners only when warranted; disclose shared sources and previous results.
 4. Capture each submission as an immutable receipt BEFORE synthesis, editing, deduplication or normalization. Hash source bytes and record acquisition metadata. Register consequential claims and relationships separately from raw receipts.
@@ -86,6 +98,14 @@ The modes may alternate. Expansion may create redundancy; reduction may reveal a
 
 ### 6. Hashkey doctrine — mandatory operational substrate
 Hashkeys implement demarcation, addressability, receipt correspondence, recursion and incremental reuse. They are not decorative citations, hashes of headings, or evidence of semantic correctness. Every consequential source clause, obligation, candidate, constituent, commission, receipt, encounter, predicate, evaluation, ruling, residual, relationship and snapshot MUST have a stable address and immutable revision. Fine-grained prose may be indexed by a source span rather than duplicated. Scope determines granularity; do not confuse volume of hashed text with completeness.
+
+#### Why both continuity and lookup matter
+
+**Provenance and information fidelity.** Lowering changes representation. Reduction intentionally removes material. At each step, test the successor against the obligations and original receipts as well as the immediate predecessor. A paraphrase of a paraphrase can lose an exception even when each edit looks reasonable. A preserved counterexample becomes a test for the next reduction. Reuse a previous ruling only after checking its dependencies. Multiple copies of one receipt count as one source.
+
+**Search and recovery.** A reader with one key MUST be able to find the selected node and every referring entry by exact token match. The table of contents is a searchable view of the registry. It can be a small appendix or a separate machine-readable index. Keep method metadata out of the reader-facing artifact. For prose, use a keyed node record pointing to the exact artifact revision and span.
+
+Use `key@revision_sha256` in a text index or equivalent paired fields in structured data. Include the subject reference on each receipt association and the receipt reference on the corresponding node or relation. Index both directions. A text search finds candidates across history. Resolve by exact key, snapshot and revision. A renamed heading keeps its identity. A merger retains each old key with its disposition and a link to the successor.
 
 #### 6.1 Identity versus revision versus raw receipt
 Preserve the established ECTA identity convention:
@@ -137,14 +157,52 @@ Every transformation has an explicit before/after snapshot, affected units, pres
 #### 6.5 Invalidation and reuse
 Judgments declare positive reads and negative search watches (e.g., a claim that no alternative was found is invalidated by a newly qualifying alternative). On a consequential change, traverse reverse typed invalidating edges and affected watches to a fixed point. Mark dependent judgments stale; reopen affected accepted, rejected, deferred and competing judgments. Preserve unrelated accepted records. If dependency closure is uncertain, broaden review or block selective certification. Reuse verdicts only when subject, predicates, relevant evidence/read/watch versions, configuration and authority remain equivalent under the declared policy. Recheck compositions after change. Registry operations are mandatory for recursive execution; an unrecorded change cannot be safely inherited.
 
+#### Worked lookup across two passes
+
+This is a slice of a ledger. Each reference below is a literal key followed by `@` and its full revision digest. Search for `demo:a3496f998d659bf8fd3e` to recover the rule and both relationships, even after the section title changes.
+
+**Table of contents · snapshot S2**
+
+| Subject | Selected revision |
+|---|---|
+| Expiry rule | `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` |
+| Policy receipt | `demo:6afaff5b6aac8be5a0b6@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2` |
+| Owner case | `demo:9323847493be6fcf4553@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` |
+
+**Nodes**
+
+Each line below a reference is the exact canonical JSON payload, without a trailing newline. Mint each key with namespace `demo` and the indicated kind and slug.
+
+- `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` · `obligation export/expired`
+
+  `{"rule":"Reject expired links even for owners."}`
+- `demo:6afaff5b6aac8be5a0b6@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2` · `receipt export/policy`
+
+  `{"byte_length":37,"receipt_sha256":"08eef16c2b44d649ae8ed8f6e337b65c18222b0c9d475736698f93c40762a881"}`
+- `demo:9323847493be6fcf4553@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` · `test export/expired`
+
+  `{"expected":"reject","expired":true,"owner":true}`
+
+**Receipt and relation index**
+
+- S1 · `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308` extracted from `demo:6afaff5b6aac8be5a0b6@c689a13b9655298beaf08206bd6844636e37c9e58f3df02f02581497832ad0d2`, bytes [0, 37). Raw UTF-8 capture, no newline, is `Reject expired links even for owners.`
+- S2 · `demo:9323847493be6fcf4553@92eb5caec18e4d673534387b6e552123697a89f68cad2bc266e045ce0a74a224` exercises `demo:a3496f998d659bf8fd3e@08d1d00761c77d88f08db2bb09f9df74a2bfbb208259580fa22dd387f5527308`. The test defines an expected result. Execution evidence would require its own receipt.
+
+The first pass extracted the rule. The second lowered it to a test. A later proposal to merge all expiry tests into one non-owner case loses the only check for an owner exemption. Follow the test back to the rule and the original receipt before accepting that merge. Retain the rejected proposal and the uncovered case so the next pass knows what a cheaper replacement must demonstrate.
+
 ### 7. Accounting and acceptance gates
 Applicability: ACTIVATE, INHERIT, EXCLUDE, BLOCKED, DEFER. Execution status: NOT_RUN, RUNNING, COMPLETE, FAILED, INTERRUPTED. Contribution disposition: INCORPORATED, SUBSUMED, COMPOSED, SUPERSEDED, REJECTED, NOT_APPLICABLE, DEFERRED, BLOCKED. Do not substitute one status axis for another.
+
+**Lookup gate.** For every in-scope index entry, resolve exactly one selected record for its key and revision in that view. Recompute its digest. Follow required receipt links to verified captures and check that reverse lookup recovers the same subject revisions. Check affected obligations against source spans and prior counterexamples. A mismatched revision, ambiguous selection or broken required link blocks promotion. Retain the last verified snapshot and report the offending references. A passing lookup alone cannot certify semantic fidelity.
 
 Before an effective commit, verify: all relevant receipts are present or explicitly missing; digests recompute; revision references resolve; source spans match captured artifacts; each commission and contribution is accounted for; all required obligations have current support and effective correspondence; no unresolved invalidating contradiction; adjudication authority is valid; joint composition meets target. Reductive commits additionally verify strict cost improvement and preservation. Missing necessary evidence blocks acceptance, even when the ledger is complete.
 
 ### 8. Reference pseudocode
 ```
-parent = admit_and_freeze(charter, sources)
+ledger = open_named_parent_or_initialize_fresh(charter)
+capture_inputs_before_interpretation(ledger, sources)
+record_activation_and_verify_inherited_index(ledger)
+parent = admit_and_freeze(charter, sources, ledger)
 while budget_allows():
     gap = current_gap(parent, mode, charter)
     if no_justified_work(gap): break
@@ -156,12 +214,13 @@ while budget_allows():
     for candidate in authorized_order(candidates):
         invalidate_affected_dependencies(candidate)
         reevaluate_currentness_and_composition(candidate)
-        if all_commit_gates_pass(candidate, mode, charter):
+        index_candidate_and_receipt_links(ledger, candidate)
+        if lookup_gate_passes(ledger, candidate) and all_commit_gates_pass(candidate, mode, charter):
             parent = freeze_effective_snapshot(candidate)
         else:
             retain_candidate_and_disposition(candidate)
     if stagnation_or_oscillation(): break
-return freeze_handoff(parent, residuals, convergence_axes, stop_reason)
+return freeze_handoff(parent, ledger, residuals, convergence_axes, stop_reason)
 ```
 This describes obligations, not a mandatory sequential scheduler. Parallel branches must be reconciled against a current common parent before commit; otherwise rebase and re-evaluate. Invalidation in an unaccepted branch does not mutate the effective parent.
 
@@ -174,7 +233,7 @@ Use finite action/retry/depth bounds. A semantic frontier fingerprint excludes c
 A contract requires propositions P and Q with traceable support. The parent artifact contains sections A, B and C; A supports P, B independently supports P, C supports Q. Each section and proposition has a stable key and pinned revision. R1 proposes removing B. Capture the candidate, evaluate whether A supplies the required support (including independence if required), and measure the declared cost. If B provides required independent corroboration, reject removal. Otherwise accept only after mapping P to A, Q to C, tombstoning B, preserving its source receipt, and reopening judgments that read B. Removing A and B together fails. R2 might combine A and C while preserving both propositions. R3 might reconstruct the artifact using a different organization. If Q is discovered to lack adequate support, expansion must address it; shortening the artifact cannot resolve that gap. No illustrative digest is presented as a real computed value.
 
 ### 11. Deliverable contract
-The primary output is the requested artifact in the form its reader requires. Alongside it, every run returns the charter, source manifest, registry and receipt references, activation accounting, typed relations and reverse lookup, correspondence/disposition ledger, evaluation evidence, effective and candidate manifests, convergence axes, residuals and next commission. Small runs can consolidate these in one table/file placed after the artifact; complex runs should use durable machine-readable stores. Never include raw credentials. A human or AI can operate the methodology; no model, provider or programming language is required.
+The primary output is the requested artifact in the form its reader requires. Alongside it, every run returns the activation record, keyed table of contents, lookup results, charter, source manifest, registry and receipt references, activation accounting, typed relations and reverse lookup, correspondence/disposition ledger, evaluation evidence, effective and candidate manifests, convergence axes, residuals and next commission. Small runs can consolidate these in one table/file placed after the artifact; complex runs should use durable machine-readable stores. Never include raw credentials. A human or AI can operate the methodology; no model, provider or programming language is required.
 
 #### 11.1 Output discipline
 The invariants, layers, operations and domains are obligations on the reasoning, not the outline of the deliverable.
@@ -189,3 +248,6 @@ The invariants, layers, operations and domains are obligations on the reasoning,
 
 ### 12. Provenance and unresolved design decisions
 Expansion architecture and identity/revision conventions inherit the earlier Enumerative Cascading Tier Algorithm (especially sections 7, 13–16) and the established Triple Hecate discussion. Reduction architecture follows the author's correction: all three reductive orders in Tier 1; five invariants in Tier 2; domain-specific Tier 3 intentionally unprovided. Mandatory raw receipt capture, explicit cross-mode correspondence, commit gates and cost comparison formalize the combined design and are proposed additions, not claims of verbatim recovery of an earlier receipt specification. The precise software Tier 3 catalogue should be imported from its existing authoritative artifact when needed; no new reductive domain profile is invented. This document is a usable proposed specification, not a verified implementation or proof of convergence. Version 0.2.1 adds §11.1 after an observed failure in which a run rendered every invariant, layer and domain as a filled slot in the deliverable: 168 of 168 cells activated, templated prompts, slash-tuples, renamed domains and method scaffolding in a product specification. Version 0.2.2 adds §1.1: the same failure also had an execution cause, namely treating each rung of each tier as a one-to-one obligation. Version 0.2.3 makes the order of the five invariants normative. They form a sequential pipeline on one artifact, each consuming the previous output (E-T1). This supersedes the earlier statements that their prose order is not a runtime sequence (three-tier doctrine §1; ECTA §4), which had let runs pose each invariant as an independent question. Those statements remain in their historical records and no longer govern. Its own next adjudication should test receipt loss, ambiguous identity, merged claims, stale judgments, jointly unsafe deletion, cost tradeoffs, unauthorized charter mutation and premature convergence.
+
+
+Version 0.2.4 makes hashkey activation explicit at entry, resumption and handoff. It adds a round-trip lookup gate and an example of evidence preserved across lowering and reduction. The identity scheme is unchanged.

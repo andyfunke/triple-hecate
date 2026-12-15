@@ -1,10 +1,22 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Triple Hecate v0.2.3 is a bidirectional method for bounded, auditable reasoning. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
+description: Triple Hecate v0.2.4 requires hashkey activation before every pass. Expansion establishes sufficiency through five invariants, six inference layers and an optional software profile. Reduction establishes necessity through elimination, consolidation and reconstruction, measured against a declared preservation contract and cost. Both modes share a hash-keyed ledger, immutable receipts and explicit convergence. Use it when the user names "triple hecate", "hecate", "ECTA", "expansion/reduction", "five pillars", "receipts" or "hashkey table". Also use it when the user explicitly asks for exhaustive, adjudicated, minimal or convergence-checked work, such as reconciling competing specifications, auditing a design against its obligations, or shrinking an artifact without losing required content. Don't use it for ordinary writing or coding just because the task is substantial.
 ---
 
-# Triple Hecate (v0.2.3)
+# Triple Hecate (v0.2.4)
+
+## First action on every invocation (§0)
+
+**Activate hashkeys before reasoning, including on every restart.** This applies to expansion, lowering, reduction and handoff. Sparse tier selection never switches it off.
+
+1. **Open the ledger.** For new work, capture the inputs before interpretation and initialize the registry and keyed table of contents. For continued work, load the named snapshot, registry, receipts, rulings and unresolved items. Verify the inherited references before reuse. Record missing history as a gap.
+2. **Make the work searchable.** Repeat each literal key in the ledger's table of contents, its node record and every entry referring to it. Pin the full revision. A receipt keeps its own key and names its subjects in the index. Leave the captured bytes untouched.
+3. **Carry evidence forward.** Record what each transformation retained, changed, merged or dropped, why, and where each obligation now lives. Keep counterexamples and rejected alternatives. Before acceptance, trace from the index to the selected node and its evidence, then back from each receipt to the affected judgments.
+
+Record activation in the ledger with the parent or fresh start, index locator, capture references, verification result and gaps. If hashing is unavailable, use temporary `UNHASHED` identifiers and mark integrity incomplete. Provisional work may continue. Verified acceptance requires successful checks.
+
+Continuity lets a later reduction check the original source and every earlier counterexample. Exact search lets a new operator recover that evidence without guessing which heading or summary to trust.
 
 > And we fairies, that do run
 > By the triple Hecate's team …
@@ -21,7 +33,7 @@ Triple Hecate is a method. It does not guarantee truth or global optimality.
 
 ## Reference files
 
-Load only what the task needs. Section numbers (§) refer to the file named in each item.
+Always apply §§0 and 6. Load other sections as needed. Section numbers (§) refer to the file named in each item.
 
 - `references/triple_hecate.md` is the **governing specification**. Where it conflicts with anything else, it wins.
   - §1.1 proportionate application
@@ -39,7 +51,7 @@ Load only what the task needs. Section numbers (§) refer to the file named in e
 - `assets/cell-catalogue.tsv` lists the 300 E-T3 addresses (pillar × layer × domain). It holds addresses only and records no decisions. Use it for planning only. Never reproduce it in the output.
 - `scripts/hecate_hash.py` computes keys, revision digests and receipt digests deterministically (§6.1). Use it rather than writing digests by hand.
 
-The legacy documents describe the invariants as unordered. v0.2.3 supersedes that: they run in sequence.
+The legacy documents describe the invariants as unordered. v0.2.4 supersedes that: they run in sequence.
 
 ## The grid is for reasoning, not the output (§11.1)
 
@@ -122,7 +134,7 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
 
 ## 3. Run the shared protocol (§5, §8)
 
-1. Admit the charter and freeze the parent. Verify the source and registry digests.
+1. Check the activation record, admit the charter and freeze the parent. Verify the source and registry digests.
 2. Enumerate the remaining gap. That is unmet obligations for expansion, or admissible reduction opportunities for reduction. Record work that is excluded, inherited, deferred or blocked.
 3. Mint keyed commissions. Each states its reads, expected outputs, predicates, budget and runner exposure.
 4. **Capture every submission as an immutable receipt *before* interpreting it.** That means before synthesis, editing, deduplication or normalization. Hash the exact bytes. Register claims separately from the receipts they came from.
@@ -136,6 +148,7 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
 
 All of these must hold before any effective commit:
 
+- Every in-scope table of contents entry resolves to one selected node at the pinned revision. Required receipts resolve and reverse lookup returns the same subjects. Check the actual meaning against source spans and earlier counterexamples. Block promotion on broken links or stale revisions.
 - Every receipt is present, or explicitly recorded as missing.
 - Digests recompute.
 - Revision references resolve.
@@ -185,7 +198,7 @@ Also report coverage and the opportunities left unexamined.
 The primary output is the artifact that was asked for, in its natural form. Alongside it, every run returns the ledger below, kept separate from the artifact as the "grid" rules above require. Small runs can consolidate the ledger into one closing table.
 
 - the charter and source manifest
-- registry and receipt references
+- activation record, keyed table of contents, registry and receipt references, and lookup results
 - the activation accounting
 - typed relations, with reverse lookup
 - the correspondence and disposition ledger

@@ -13,6 +13,17 @@ It can enumerate a prompt, compile research, develop a specification, adjudicate
 
 No particular model, application, programming language or infrastructure is required.
 
+## Start every pass with the hashkey doctrine
+
+**Open or inherit the keyed ledger before reasoning.** A single pass can work without it. Recursive reduction depends on being able to recover the evidence behind each decision.
+
+- **Preserve meaning across passes.** A requirement becomes a design, a test or a shorter rule. Keep its original receipt, every revision, the reason for each change and the surviving obligation. A failed reduction leaves a counterexample the next pass can test. This is how the evidence grows while the artifact shrinks.
+- **Find the evidence by exact key.** Copy one key from the table of contents. Search for it to find the node and all referring entries, including receipt associations from earlier passes. Match the pinned revision to distinguish current work from history. Follow the links in reverse to see what must reopen when a source changes.
+
+Try searching for `demo:a3496f998d659bf8fd3e` in the [operational specification](triple_hecate.md). It connects an expiry rule to its source and a test that a proposed reduction would lose.
+
+Capture before interpretation. Verify the index in both directions before accepting changes. Hashes establish integrity relative to a recorded digest. Check meaning separately. Without verified hashing, mark temporary identities `UNHASHED` and the result provisional.
+
 ## The algorithm
 
 Five invariants govern every execution: **demarcation, decomposition, enumeration, recursion and convergence.**
@@ -26,16 +37,6 @@ Triple Hecate operates in two complementary modes:
 | Establish sufficiency. | Establish necessity within declared bounds. |
 
 Operations activate selectively; the five invariants do not. Domain-specific constraints apply where appropriate. Reduction must preserve the correctness contract and improve a declared cost criterion. Expansion and reduction can recursively invoke one another.
-
-## The hashkey doctrine
-
-Hashing is part of the execution mechanism, not an optional logging feature.
-
-Consequential obligations, contributions, judgments and artifacts receive stable identities and immutable revision hashes. Capture raw receipts before interpretation or synthesis. Maintain correspondence from commissioned work to receipts, extracted claims, adjudications and effective artifacts.
-
-When a dependency changes, reopen affected judgments rather than restarting the entire problem. When a constituent is removed or consolidated, retain its provenance and account for its obligations.
-
-Hashes establish integrity and addressability, not semantic truth. Fidelity and correctness must be evaluated. Without verified hashing, temporary identifiers must be marked `UNHASHED`; do not certify an unverified registry.
 
 ## How to use the specification
 
