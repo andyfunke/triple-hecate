@@ -13,15 +13,17 @@
 
 > Triple Hecate this project brief.
 
-That runs **EXPAND Tiers 1 + 2**, even on software. **CONTRACT** and **Tier 3** each require an explicit request. Hashkeys are always active.
+**Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
+
+Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
 
 ## Make it specific to your corpus
 
-Tier 3 supplies domain-specific checks. The included [software engineering categories](skills/triple-hecate/references/legacy/three-tier-doctrine.md) can be edited or replaced entirely. Build your own matrix from the material you actually work with.
+The [software categories](skills/triple-hecate/references/legacy/three-tier-doctrine.md) are optional. Adapt them to the material under review.
 
-> EXPAND then CONTRACT this manuscript corpus using Triple Hecate Tiers 1 and 2 only. Derive a Tier 3 called Folios. Minimize duplicate checks while preserving every source-backed distinction.
+> Expand this manuscript corpus, then contract redundant checks while preserving source distinctions. Name the profile Folios.
 
-Save the versioned profile. Then ask “EXPAND with Tier 3 Folios on this page.” [See the worked distinction between line starts and paragraph starts](triple_hecate.md#21-build-a-tier-3-for-your-corpus).
+[Build a corpus profile](triple_hecate.md#21-build-a-profile-for-your-corpus).
 
 ## Start every pass with the hashkey doctrine
 
@@ -46,7 +48,7 @@ Triple Hecate operates in two complementary modes:
 | Research, infer, interpolate, evaluate, adjudicate and synthesize. | Eliminate, consolidate and reconstruct. |
 | Establish sufficiency. | Establish necessity within declared bounds. |
 
-Operations activate selectively; the five invariants do not. Apply the Tier 3 matrix only on explicit invocation. Reduction must preserve the correctness contract and improve a declared cost criterion. When both modes are requested, one can reopen work in the other.
+Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity. Contraction also requires preservation and strict cost improvement.
 
 ## How to use the specification
 
@@ -103,7 +105,7 @@ Triple Hecate does not guarantee truth, global minimality or universal convergen
 
 ## Working with Trismegistus
 
-Triple Hecate enhances reasoning. [Trismegistus](https://github.com/andyfunke/trismegistus) lowers software requirements into code and tests. To use both, pass a specification and any keyed evidence to Trismegistus. A builder can return a counterexample that exposes a missing requirement or a faulty decomposition. Each operator works independently.
+[Trismegistus](https://github.com/andyfunke/trismegistus) owns Testgen and bidirectional lowering. Triple Hecate examines coverage and repairs specification defects. Each operator works independently.
 
 ## Specification
 
@@ -114,4 +116,3 @@ Triple Hecate enhances reasoning. [Trismegistus](https://github.com/andyfunke/tr
 ## Licence
 
 [CC BY 4.0](LICENSE): free to share and adapt, with attribution to andyfunke.
-

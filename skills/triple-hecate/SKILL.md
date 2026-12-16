@@ -1,16 +1,14 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Use when the user requests Triple Hecate, Hecate or ECTA, or explicitly asks for its expansion, reduction or profile derivation method. Activate hashkeys first. Default to EXPAND Tiers 1 and 2. CONTRACT and Tier 3 each require explicit invocation. Supports replaceable corpus profiles and Trismegistus handoffs.
+description: Use for Triple Hecate, Hecate or ECTA, expansion, reduction and corpus profiles. Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.
 ---
 
-# Triple Hecate (v0.3.0)
+# Triple Hecate (v0.3.1)
 
-**Default invocation = EXPAND, Tiers 1 and 2.** Activate hashkeys first. Tier 1 runs all five invariants in order. Tier 2 is active with selective use of its six inference layers. If no target is available, request the artifact or objective.
+**Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
 
-- **CONTRACT** (also REDUCE or reduction) requires an explicit request. It runs R-T1 and R-T2. Run both modes only when both are requested, in the requested order. Scope recursion to authorized modes.
-- **Tier 3 requires its own explicit request.** Software subject matter, an installed profile, prior use and a request to contract do not activate it. An unqualified Tier 3 request in expansion selects the supplied software engineering profile for software. For another corpus, resolve a named profile or request one. Never silently apply software categories to unrelated material.
-- Deriving a profile and applying it are separate operations. Record the modes, selected tiers and any profile revision in the charter. Carry evidence across passes without inheriting permission to change modes. These instructions supersede legacy tier selection.
+Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
 
 ## First action on every invocation (§0)
 
@@ -53,8 +51,7 @@ Always apply §§0 and 6. Load other sections as needed. Section numbers (§) re
   - §10 worked example
   - §11 deliverable and §11.1 output discipline
 - `references/legacy/ecta-spec.md` is the earlier ECTA specification. v0.2 inherits its §7 and §13–16 for identity, the control loop and termination. Consult it for detail that v0.2 summarizes.
-- `references/legacy/three-tier-doctrine.md` is the authoritative source for the **E-T3 software profile**: ten domains, each with a stable `th:` key. Use §3 only for explicitly selected software Tier 3. Keep its identifiers. The current §0 supersedes legacy activation rules.
-- `assets/cell-catalogue.tsv` lists the 300 software-only E-T3 addresses (pillar × layer × domain). It holds addresses only and records no decisions. Use it for planning only. Never reproduce it in the output.
+- The legacy three-tier doctrine supplies the software category names and th keys. The 300 catalogue cells are optional planning addresses. Its historical tier assignments are superseded.
 - `scripts/hecate_hash.py` computes keys, revision digests and receipt digests deterministically (§6.1). Use it rather than writing digests by hand.
 
 The legacy documents describe the invariants as unordered. v0.3.0 supersedes that: they run in sequence.
@@ -102,7 +99,7 @@ A charter change starts a new, separately authorized epoch. It never quietly rel
 
 ## 2. Choose the mode and activate tiers
 
-For corpus customization read §2.1. Explicitly EXPAND then CONTRACT using Tiers 1 and 2 only to derive a versioned matrix of atomic facts and checks. Preserve source links and discriminating exceptions. The resulting matrix may modify or replace the software categories. Apply it only when separately invoked. For comparison handoffs follow §11.2.
+Read §4.1 before work. Apply all three tiers. Derive optional profiles under §2.1. Reasoning cells remain selective. This never exempts required cases or judgments.
 
 ### Expansion (§3)
 
@@ -114,13 +111,10 @@ For corpus customization read §2.1. Explicitly EXPAND then CONTRACT using Tiers
   5. Convergence evaluates the result.
 
   The product is one progressively processed artifact, not five answers. Never pose, answer or report an invariant as a standalone question. The sequence runs at every activated layer.
-- **E-T2: six layers, selective.** L0 Research, L1 Logical inference, L2 Interpolation, L3 Evaluation, L4 Adjudication and L5 Synthesis.
+- **E-T2.** Assess all six layers and select relevant operations. L0 Research, L1 Logical inference, L2 Interpolation, L3 Evaluation, L4 Adjudication and L5 Synthesis.
   - Mark each layer's applicability.
   - Every consequential contribution gets a vertical comparison against the charter and the parent, even when nothing collides with it horizontally.
-- **E-T3: opt-in corpus profile.** Apply only the explicitly invoked profile. Software engineering is the supplied option.
-  - Import the ten domains from the legacy doctrine.
-  - Freeze the intended behavior before making changes.
-  - Verify the actual execution path.
+- **E-T3.** Run the six judgments and exhaustion checks in §4.1. Test every proposed addition for a distinct consequence.
 
 ### Reduction (§4)
 
@@ -136,7 +130,9 @@ For corpus customization read §2.1. Explicitly EXPAND then CONTRACT using Tiers
   - Enumeration accounts for transformations and how they interact.
   - Recursion re-examines the changed dependencies.
   - Convergence establishes that no further justified reduction exists within the search window.
-- **R-T3: opt-in preservation profile.** Require a contraction-capable profile when invoked. Otherwise use the declared contract and authorized, evaluable transformations. No reductive profile is bundled.
+- **R-T3.** Require the same judgments plus preservation, joint removal checks and strict cost improvement.
+
+Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity. Apply nullification continuously in both modes. Reopen consumers. For software lowering, Trismegistus owns Testgen. Review its frozen tests and return defects to the responsible premise.
 
 **Commit rule for reduction:** exploration branches may temporarily cost more. An *accepted* reductive commit MUST strictly improve the declared cost ordering and pass every preservation predicate. When costs conflict, use the predeclared ordering or ask the owner. Never trade one cost for another without saying so.
 
@@ -175,8 +171,8 @@ Reductive commits must also show strict cost improvement and preservation. Missi
 |---|---|
 | Applicability | `ACTIVATE` `INHERIT` `EXCLUDE` `BLOCKED` `DEFER` |
 | Execution | `NOT_RUN` `RUNNING` `COMPLETE` `FAILED` `INTERRUPTED` |
-| Disposition | `INCORPORATED` `SUBSUMED` `COMPOSED` `SUPERSEDED` `REJECTED` `NOT_APPLICABLE` `DEFERRED` `BLOCKED` |
-| Per-axis result | `PASS` `FAIL` `UNKNOWN` `BLOCKED` `NOT_APPLICABLE` `NOT_RUN` |
+| Disposition | INCORPORATED, SUBSUMED, COMPOSED, SUPERSEDED, NULLIFIED, REJECTED, NOT_APPLICABLE, DEFERRED, BLOCKED |
+| Judgment | OPEN, PASS, FAIL, MISSING_EVIDENCE, STALE |
 
 ## 5. Declare convergence (§9)
 

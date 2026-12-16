@@ -1,19 +1,9 @@
 # Triple Hecate · quick manual
 
-Use it to find what a draft is missing, or explicitly ask it to remove what you can do without.
+**Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
 
-**Default — EXPAND Tiers 1 + 2.** Give it a target. Hashkeys start automatically. Software engineering Tier 3 and contraction are opt-in separately.
+Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
 
-| Say this | What happens |
-|---|---|
-| “Triple Hecate this proposal.” | Find missing obligations, evidence and open questions. Return a revised proposal. |
-| “Triple Hecate CONTRACT this proposal. Minimize word count. Preserve every commitment and exception.” | Test deletions and mergers against the original. |
-| “Triple Hecate EXPAND Tier 3 software engineering on this API.” | Add applicable software checks to Tiers 1 and 2. |
-| “Triple Hecate EXPAND then CONTRACT this corpus using Tiers 1 and 2 only. Derive a Tier 3 named Folios. Minimize duplicate checks without losing distinctions.” | Produce a versioned matrix of atomic facts and checks. |
-| “Triple Hecate EXPAND with Tier 3 Folios on this new page.” | Apply the supplied custom matrix in place of software categories. |
+Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity.
 
-**To resume**, supply the previous artifact, keyed index and receipts. Name the mode and any Tier 3 again. Search a key to trace a change to its source.
-
-**To check a translation**, give the source and result to [Trismegistus](https://github.com/andyfunke/trismegistus). It reconstructs what the result says independently and reports what changed.
-
-[Full specification](triple_hecate.md)
+Ask for expansion to expose omissions or authorize contraction with a preservation target and cost. In either mode challenge a proposition by removing it and checking the whole result. Return a test defect to Trismegistus for Testgen. See [§4.1](triple_hecate.md#41-tier-3-in-both-modes) for the complete protocol.

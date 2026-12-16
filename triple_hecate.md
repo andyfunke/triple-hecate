@@ -1,14 +1,12 @@
 # Triple Hecate
 ## Bidirectional cascading enumeration and reduction
-Version 0.3.0 — proposed integrated doctrine
+Version 0.3.1 — mandatory admission and exhaustion
 
 ### 0. Invocation and hashkey activation
 
-**Default invocation = EXPAND, Tiers 1 and 2.** Activate hashkeys first. Tier 1 runs all five invariants in order. Tier 2 is active with selective use of its six inference layers. If no target is available, request the artifact or objective.
+**Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
 
-- **CONTRACT** (also REDUCE or reduction) requires an explicit request. It runs R-T1 and R-T2. Run both modes only when both are requested, in the requested order. Scope recursion to authorized modes.
-- **Tier 3 requires its own explicit request.** Software subject matter, an installed profile, prior use and a request to contract do not activate it. An unqualified Tier 3 request in expansion selects the supplied software engineering profile for software. For another corpus, resolve a named profile or request one. Never silently apply software categories to unrelated material.
-- Deriving a profile and applying it are separate operations. Record the modes, selected tiers and any profile revision in the charter. Carry evidence across passes without inheriting permission to change modes. These instructions supersede legacy tier selection.
+Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
 
 
 **Activate hashkeys before reasoning, including on every restart.** This applies to expansion, lowering, reduction and handoff. Sparse tier selection never switches it off.
@@ -24,7 +22,7 @@ A pass can produce a plausible answer without this record. The next pass then ha
 ### 1. Purpose
 Triple Hecate governs bounded reasoning through two complementary modes: expansion establishes sufficiency; reduction establishes necessity relative to a declared preservation contract and permitted transformations. Neither implies the other. The modes share a keyed ledger, immutable receipts, dependency graph, and explicit convergence predicates. This is a methodology, not a guarantee of truth or global optimality.
 
-Normative terms: MUST denotes a mandatory obligation; SHOULD denotes a default requiring justification to depart; MAY denotes a permissible operation. Tiers 1 and 2 are domain-independent. Tier 3 is replaceable. The bundled profile covers software engineering expansion.
+Normative terms: MUST denotes a mandatory obligation; SHOULD denotes a default requiring justification to depart; MAY denotes a permissible operation.
 
 #### 1.1 Proportionate application
 The tiers are instruments, not quotas. Work is driven by the obligations of the problem, and rungs are used where they bite. Coverage is measured against those obligations, never against the number of rungs exercised.
@@ -38,15 +36,15 @@ Before work, freeze an epoch charter with: problem statement; scope and exclusio
 
 Distinguish target, evidence, hypothesis, implementation and judgment. Unknowns remain unknown. A complete account of a missing obligation is not its fulfillment. The output may be prose, a proof, a research corpus, a design, software or another artifact.
 
-#### 2.1 Build a Tier 3 for your corpus
+#### 2.1 Build a profile for your corpus
 
-Tier 3 is a replaceable matrix of atomic facts and checks. The supplied expansion profile decomposes software engineering into categories. Modify individual categories or replace the entire matrix. Keep Tiers 1 and 2 unchanged. The corpus may be a collection of interviews, research papers, manuscripts, tests or any bounded body of evidence.
+A profile supplies replaceable domain checks. It does not define Tier 3. Keep the original keys when importing established categories.
 
 1. **Bound the corpus.** Pin a source manifest, intended use, unit of analysis and acceptance criteria. Reserve representative edge cases for checking the profile.
-2. **EXPAND T1 + T2 with T3 off.** Enumerate distinctions the corpus actually requires. Split compound claims into independently checkable facts. Group them into categories. Link each fact to a source span and record exceptions, conflicts and unknowns.
-3. **Explicitly CONTRACT T1 + T2 with T3 off.** Minimize duplicate checks while preserving coverage, counterexamples and source links. Merge only when the same evidence would decide both checks in every relevant case. Retain aliases and reasons. If contraction was not requested, hand off the expanded draft here.
+2. **EXPAND with all three tiers.** Enumerate distinctions the corpus actually requires. Split compound claims into independently checkable facts. Group them into categories. Link each fact to a source span and record exceptions, conflicts and unknowns.
+3. **Explicitly CONTRACT with all three tiers.** Minimize duplicate checks while preserving coverage, counterexamples and source links. Merge only when the same evidence would decide both checks in every relevant case. Retain aliases and reasons. If contraction was not requested, hand off the expanded draft here.
 4. **Validate and version.** Test the matrix against held-out cases where available. Identify missing distinctions and record limitations. Freeze the profile key, revision, corpus snapshot, supported modes and coverage map. A changed corpus reopens affected rows.
-5. **Invoke Tier 3 by name** in a subsequent pass or an explicitly requested later phase. Pin the selected revision. For contraction, supply the additional R-T3 criteria in §4. Activating a profile never changes the underlying evidence standard.
+5. **Apply a profile by name** when requested. Pin the selected revision and preserve the current contract.
 
 A useful row contains a stable fact key, category, atomic claim, source reference, applicability condition, check and counterexample. Keep a claim's truth status separate from the fact that a source asserted it.
 
@@ -89,9 +87,9 @@ All five apply, in sequence, at each activated layer. A single track is valid; i
 
 Account for applicability of each layer; execute selectively. A layer can inherit current evidence or be excluded with justification. No consequential contribution may escape evaluation and disposition merely because no horizontal collision exists. Vertical comparison to the charter and parent is mandatory; horizontal comparison is conditional upon intersecting tracks or constraints. Layers are not a rigid waterfall: an event can reopen the relevant preceding work.
 
-#### E-T3 — Optional corpus profile
+#### E-T3 — Mandatory admission and exhaustion
 
-Only on explicit Tier 3 invocation, apply the selected profile (§2.1). Use its own categories and atomic facts. The following coverage and counts apply only to the bundled software engineering profile.
+Use §4.1 to test additions and retained distinctions. The optional software profile below supplies examples only.
 
 The ten software categories are Identity, Topology, Contracts, State, Authority, Persistence, Resources, Recoverability, Verification and Composition. Enumerate applicability of units, interfaces/dependencies, contracts, state, authority, persistence, resources, recoverability, verification and composition. Use the established software profile to supply concrete checks; freeze intended behavior before bounded changes; distinguish actual production behavior from intended behavior; verify the actual execution path. Five pillars × six layers × ten domains gives 300 possible addresses, not 300 compulsory calls. Retain the original profile's identifiers if imported. This overview does not supersede a more precise existing software profile.
 
@@ -109,11 +107,39 @@ Escalate selectively when a lower order cannot address a relevant source of comp
 #### R-T2 — Five invariants (mandatory)
 Demarcation freezes preservation obligations and cost; decomposition identifies removable units and dependencies; enumeration accounts for admissible transformations and their interactions; recursion reexamines changed dependencies and new opportunities; convergence establishes no further justified reduction in the declared search window. They run in that order on the same candidate, each consuming the previous one's output, as in E-T1. These govern R-T1 throughout, not as a subsequent pass.
 
-#### R-T3 — Explicitly selected preservation profile
+#### R-T3 — Mandatory admission and exhaustion
 
-Only on explicit invocation, use a profile declared for contraction. No ready-made reductive profile is bundled. If requested but missing, report the gap before applying it.
+Apply §4.1 to preserved behavior, joint transformations and strict cost improvement. A corpus profile is optional.
 The domain supplies preservation predicates, evaluation oracles, transformation permissions, cost units, escalation economics and evidence thresholds. The universal specification supplies no particular domain profile. If the domain is unspecified, only explicitly authorized general-purpose transformations with adequate evaluation may be accepted; otherwise return a blocker or bounded proposal.
 
+#### 4.1 Tier 3 in both modes
+
+Apply all six judgments to the declared artifact and its consequential units. At entry, identify which promises authorize the work. During transformation call out missing or contradictory meaning. At exit, accept only supported claims on the current artifact. The same six judgments apply throughout. Work timing, receipt status and exhaustion accounting cannot substitute for them.
+
+#### Six judgments on one claim
+
+Apply these separately to each consequential node and join at the same scope and compatible revisions. Use the original br keys below for lookup. The table adapts Bidirectional Recursion 02. Record the current rule revision separately. Each operator carries the same standalone contract.
+
+| Gate and stable address | Required examination and retained evidence |
+|---|---|
+| G1 Necessity `br:3f75f9349022ce46d819` | Name the parent obligation, intended distinction, owner and what removal or substitution breaks. Challenge an unnecessary restriction. Apply the nullity rule below. |
+| G2 Sufficiency `br:463521cb518d93d72098` | State assumptions. Demonstrate a reachable positive at the real consumer, expected and observed effects, forbidden effects and coverage. Always refusing fails. Universal claims require proof or exhaustive coverage. |
+| G3 Discrimination `br:8cbdc4daf50098f03671` | Hold the easy proxy fixed while changing a decisive premise. Also change an irrelevant detail. Record the first divergence and require the correct effect in each direction. Check sibling assumptions. A crash for an unrelated reason cannot count. |
+| G4 Composition `br:450701c74fdb1232d2aa` | Exercise producer and consumer together. Check actual identity, scope, revision, order, multiplicity, authority and effects. Try to pass local checks while violating the joint promise. Record what crossed and what was consumed. A leaf still has a caller or observable root. |
+| G5 Reconstruction `br:6984bae22c6fcf5f0b5d` | Start with the observed effect. Recover parent, scope, original supporting and opposed inputs, rule, excluded alternatives and state change. Independently replay the decisive step. Remove or swap an indispensable premise. A label, hash or count cannot stand in for that premise. |
+| G6 Closure `br:b339c86d355dc29e4b52` | Follow changed facts and watched absences through shared readers and rejected alternatives. Recheck affected results and an unaffected control. Compare incremental and fresh evaluation when possible. Repeat unchanged without duplicate effects. Account for residuals and exhaustion. |
+
+**Exactly five gate states.** Initialize a genuinely untouched obligation at OPEN. After examination, use PASS for established fulfillment, FAIL for a demonstrated violation, or MISSING_EVIDENCE when a determination lacks required support. A decisive violation takes precedence over unrelated missing evidence. If the obligation itself requires delivery of a record and its omission is proved, that delivery fails even if the underlying factual claim lacks evidence. Use STALE when a previously examined judgment has lost currency through a material change. Preserve its history and reexamine before use. A fresh examination replaces STALE with a supported determination. OPEN never means pending repair, ambiguity after examination or a lost receipt. Missing ledger entries block admission until recovered or examined. Do not infer an untouched history.
+
+Retain gate key and revision, node and parent revisions, bounded claim, actor, actual observation locator and byte receipt, comparison, verdict, residual and next action. Label self-challenge. A shared observation can support separate inferences but counts once for independence. Applicability, blocking, authority, execution and disposition are separate axes. Require six current PASS judgments per admitted claim and current support for every required dependency. No averaging or default passes. A partial commission may close only its declared deliverable. For test-only work judge the suite and keep the product separate. An unchanged dependency may inherit an observation only when its exact premise and consumer remain current. Grade the judgment independently. A changed premise invalidates prior FAIL and MISSING_EVIDENCE judgments as well as PASS.
+
+**Nullity.** Across the authorized scope, test whether removing a proposition changes any permissible interpretation, observable behavior, constraint, provenance obligation or dependent judgment. Require a removal witness or a sound equivalence argument including interactions and negative dependencies. A tautology without a separate use fails G1 for retention. Triple Hecate records NULLIFIED as a disposition, preserves a tombstone, original bytes, justification and replacement links if any, and reopens readers. Trismegistus returns the witness to the responsible specification owner. Within standalone work use the same rule only under actual change authority. Protect the root intent. A false, vague, unsupported, disputed, forbidden or currently unreachable claim is not thereby null. Consolidate duplicates under a surviving representative. Never delete all interchangeable supports on separate removal proofs. Judge the revised artifact and the removal separately from the failed retention claim.
+
+**Continuous nullification.** In expansion and contraction, test each proposed addition and retained proposition for a distinct contribution. Compare the authorized artifact with and without it, alone and alongside other proposed removals. Preserve safety constraints, exceptions, scope boundaries, provenance and deliberate repetition with an independent use. A restriction that changes behavior but lacks authority is an unsupported restriction to reject or escalate, not an empty proposition. A vague promise may require clarification. When nullity is established, remove the proposition from the effective candidate, preserve the former revision and reason under its key, recheck dependent and formerly excluded alternatives, then verify the revised whole. An audit-only commission records proposed removals without editing the source. This is mandatory even during expansion. Wider redesign or cost optimization still requires contraction authority.
+
+**Exhaustion.** Reconcile expected and observed identities in both directions, including duplicates, missing items, exclusions and their proofs, unexamined alternatives, skipped or blocked work and stale joins. Recheck affected consumers until a complete pass changes no material obligation, result or dependency. A fully executed inventory can still contain failures. A bounded claim must name its domain and unproved remainder. A time limit, repeated bad state or empty queue alone cannot establish closure. Keep execution status and gate verdicts separate.
+
+**Testgen boundary.** Trismegistus generates and freezes tests from intended behavior before candidate construction. Triple Hecate examines the proposed tests, their parent coverage, legal and adverse controls and subsequent evidence. It returns defects to Testgen. When operating alone, assess supplied evidence and identify missing observations. Do not require software tests for a prose commission. Do not create an implementation mandate or claim test readiness from design notes. A retrospective audit cannot earn test-first provenance.
 ### 5. Shared execution protocol
 1. Verify §0 activation, admit the charter and freeze a parent snapshot. Verify the source and registry digests.
 2. Enumerate the remaining gap: unmet expansion obligations or admissible reduction opportunities. Record scope and coverage, including excluded/inherited/deferred/blocked work.
@@ -222,7 +248,7 @@ Each line below a reference is the exact canonical JSON payload, without a trail
 The first pass extracted the rule. The second lowered it to a test. A later proposal to merge all expiry tests into one non-owner case loses the only check for an owner exemption. Follow the test back to the rule and the original receipt before accepting that merge. Retain the rejected proposal and the uncovered case so the next pass knows what a cheaper replacement must demonstrate.
 
 ### 7. Accounting and acceptance gates
-Applicability: ACTIVATE, INHERIT, EXCLUDE, BLOCKED, DEFER. Execution status: NOT_RUN, RUNNING, COMPLETE, FAILED, INTERRUPTED. Contribution disposition: INCORPORATED, SUBSUMED, COMPOSED, SUPERSEDED, REJECTED, NOT_APPLICABLE, DEFERRED, BLOCKED. Do not substitute one status axis for another.
+Applicability: ACTIVATE, INHERIT, EXCLUDE, BLOCKED, DEFER. Execution status: NOT_RUN, RUNNING, COMPLETE, FAILED, INTERRUPTED. Contribution disposition: INCORPORATED, SUBSUMED, COMPOSED, SUPERSEDED, NULLIFIED, REJECTED, NOT_APPLICABLE, DEFERRED, BLOCKED. Do not substitute one status axis for another. Gate judgments use only the five states in §4.1.
 
 **Lookup gate.** For every in-scope index entry, resolve exactly one selected record for its key and revision in that view. Recompute its digest. Follow required receipt links to verified captures and check that reverse lookup recovers the same subject revisions. Check affected obligations against source spans and prior counterexamples. A mismatched revision, ambiguous selection or broken required link blocks promotion. Retain the last verified snapshot and report the offending references. A passing lookup alone cannot certify semantic fidelity.
 
@@ -233,11 +259,12 @@ Before an effective commit, verify: all relevant receipts are present or explici
 ledger = open_named_parent_or_initialize_fresh(charter)
 capture_inputs_before_interpretation(ledger, sources)
 record_activation_and_verify_inherited_index(ledger)
-plan = resolve_explicit_requests_or_default_expand_T1_T2(charter)
+plan = resolve_modes_with_all_three_tiers(charter, default='EXPAND')
 parent = admit_and_freeze(charter, sources, ledger, plan)
 # Run the loop for each authorized mode in order, with its selected profile only.
 while budget_allows():
-    gap = current_gap(parent, mode, charter)
+    gap = current_gap_including_unexamined_retained_claims(parent, mode, charter)
+    evaluate_necessity_and_preserve_nullity_witnesses(gap, parent)
     if no_justified_work(gap): break
     commissions = enumerate_and_register(gap, parent)
     receipts = capture_before_interpretation(execute(commissions))
@@ -246,19 +273,21 @@ while budget_allows():
     candidates = evaluate_and_adjudicate(encounters, charter)
     for candidate in authorized_order(candidates):
         invalidate_affected_dependencies(candidate)
+        nullify_proved_empty_propositions_and_reopen_readers(candidate)
         reevaluate_currentness_and_composition(candidate)
         index_candidate_and_receipt_links(ledger, candidate)
-        if lookup_gate_passes(ledger, candidate) and all_commit_gates_pass(candidate, mode, charter):
+        if six_current_passes(candidate) and lookup_gate_passes(ledger, candidate) and all_commit_gates_pass(candidate, mode, charter):
             parent = freeze_effective_snapshot(candidate)
         else:
             retain_candidate_and_disposition(candidate)
     if stagnation_or_oscillation(): break
+convergence_axes = assess_exhaustion_and_record_all_six_judgments_even_on_stop(parent, ledger)
 return freeze_handoff(parent, ledger, residuals, convergence_axes, stop_reason)
 ```
 This describes obligations, not a mandatory sequential scheduler. Parallel branches must be reconciled against a current common parent before commit; otherwise rebase and re-evaluate. Invalidation in an unaccepted branch does not mutate the effective parent.
 
 ### 9. Convergence and terminal control
-Expansion: all required obligations are adjudicated, fulfilled and current at the declared scope. Reduction: preservation passes and no additional admissible improvement has been identified under the declared search coverage. Combined convergence requires both, and does not claim global optimality. A finite budget alone does not establish irreducibility. Record coverage and unexamined opportunities. Distinguish CONVERGED_AT_SCOPE, BOUNDED_HANDOFF, BLOCKED, BUDGET_STOP, STAGNATION, OSCILLATION, EMPTY_SCOPE, INTEGRITY_FAILURE. Each axis reports PASS, FAIL, UNKNOWN, BLOCKED, NOT_APPLICABLE or NOT_RUN with evidence. An empty work window is not automatic success.
+Expansion: all required obligations are adjudicated, fulfilled and current at the declared scope. Reduction: preservation passes and no additional admissible improvement has been identified under the declared search coverage. Combined convergence requires both, and does not claim global optimality. A finite budget alone does not establish irreducibility. Record coverage and unexamined opportunities. Distinguish CONVERGED_AT_SCOPE, BOUNDED_HANDOFF, BLOCKED, BUDGET_STOP, STAGNATION, OSCILLATION, EMPTY_SCOPE, INTEGRITY_FAILURE. Use only §4.1 states for gate judgments. An empty work window is not automatic success.
 
 Use finite action/retry/depth bounds. A semantic frontier fingerprint excludes cosmetic revisions and timestamps, but includes effective meanings, required obligations, unresolved rivals and relevant evidence. Detect recurring incompatible states and lack of meaningful progress; a fingerprint is not a complete semantic equivalence detector. Escalate only with a justified new mechanism, not repetition. Stop rather than manufacture closure.
 
@@ -281,12 +310,12 @@ The invariants, layers, operations and domains are obligations on the reasoning,
 
 ### 11.2 Interoperate with Trismegistus
 
-When requested, freeze the before and after snapshots. Pass the original obligations, candidate, source receipts, unresolved items and predicate revisions to the comparison operator. Only its coordinator sees the full crosswalk before independent reconstruction. Import findings under their original keys. Reopen affected nodes under §0 and check the changed boundary again. A successful comparison does not authorize contraction or Tier 3.
+Pass the intended behavior, keyed premises, relevant evidence and unresolved distinctions to Trismegistus for Testgen or further lowering. Import the frozen suite or smallest failing observation under its original key. Repair the responsible specification unit within authority, re-evaluate the six judgments and return the revision to affected consumers. Keep independent reviewers blind to builder conclusions until reconstruction. Both operators remain standalone.
 
 ### 12. Provenance and unresolved design decisions
-Expansion architecture and identity/revision conventions inherit the earlier Enumerative Cascading Tier Algorithm (especially sections 7, 13–16) and the established Triple Hecate discussion. Reduction architecture follows the author's correction: all three reductive orders in Tier 1; five invariants in Tier 2; domain-specific Tier 3 intentionally unprovided. Mandatory raw receipt capture, explicit cross-mode correspondence, commit gates and cost comparison formalize the combined design and are proposed additions, not claims of verbatim recovery of an earlier receipt specification. The precise software Tier 3 catalogue should be imported from its existing authoritative artifact when needed; no new reductive domain profile is invented. This document is a usable proposed specification, not a verified implementation or proof of convergence. Version 0.2.1 adds §11.1 after an observed failure in which a run rendered every invariant, layer and domain as a filled slot in the deliverable: 168 of 168 cells activated, templated prompts, slash-tuples, renamed domains and method scaffolding in a product specification. Version 0.2.2 adds §1.1: the same failure also had an execution cause, namely treating each rung of each tier as a one-to-one obligation. Version 0.2.3 makes the order of the five invariants normative. They form a sequential pipeline on one artifact, each consuming the previous output (E-T1). This supersedes the earlier statements that their prose order is not a runtime sequence (three-tier doctrine §1; ECTA §4), which had let runs pose each invariant as an independent question. Those statements remain in their historical records and no longer govern. Its own next adjudication should test receipt loss, ambiguous identity, merged claims, stale judgments, jointly unsafe deletion, cost tradeoffs, unauthorized charter mutation and premature convergence.
+Expansion architecture and identity/revision conventions inherit the earlier Enumerative Cascading Tier Algorithm (especially sections 7, 13–16) and the established Triple Hecate discussion. Reduction architecture follows the author's correction: all three reductive orders in Tier 1; five invariants in Tier 2; the former domain-specific Tier 3 was superseded by mandatory admission and exhaustion. Mandatory raw receipt capture, explicit cross-mode correspondence, commit gates and cost comparison formalize the combined design and are proposed additions, not claims of verbatim recovery of an earlier receipt specification. The precise software profile catalogue should be imported from its existing authoritative artifact when needed; no new reductive domain profile is invented. This document is a usable proposed specification, not a verified implementation or proof of convergence. Version 0.2.1 adds §11.1 after an observed failure in which a run rendered every invariant, layer and domain as a filled slot in the deliverable: 168 of 168 cells activated, templated prompts, slash-tuples, renamed domains and method scaffolding in a product specification. Version 0.2.2 adds §1.1: the same failure also had an execution cause, namely treating each rung of each tier as a one-to-one obligation. Version 0.2.3 makes the order of the five invariants normative. They form a sequential pipeline on one artifact, each consuming the previous output (E-T1). This supersedes the earlier statements that their prose order is not a runtime sequence (three-tier doctrine §1; ECTA §4), which had let runs pose each invariant as an independent question. Those statements remain in their historical records and no longer govern. Its own next adjudication should test receipt loss, ambiguous identity, merged claims, stale judgments, jointly unsafe deletion, cost tradeoffs, unauthorized charter mutation and premature convergence.
 
 
 Version 0.2.4 makes hashkey activation explicit at entry, resumption and handoff. It adds a round-trip lookup gate and an example of evidence preserved across lowering and reduction. The identity scheme is unchanged.
 
-Version 0.3.0 establishes default expansion with Tiers 1 and 2, separate opt-ins for contraction and Tier 3, and corpus-specific profile derivation. This supersedes older activation guidance, including §4.1 of the legacy three-tier doctrine. The software categories and imported keys retain their identities.
+Version 0.3.0 introduced corpus customization. Version 0.3.1 supersedes its optional Tier 3. Profiles remain optional. The six gate addresses follow Bidirectional Recursion 02. On migration distinguish untouched OPEN from examined MISSING_EVIDENCE using original receipts. Preserve historical records.

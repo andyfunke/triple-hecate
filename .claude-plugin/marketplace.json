@@ -7,7 +7,7 @@
     {
       "name": "triple-hecate",
       "source": "./",
-      "description": "Expand with Tiers 1 and 2 by default. Explicitly request contraction or a replaceable Tier 3 corpus profile. Preserve keyed evidence across passes."
+      "description": "Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion."
     }
   ]
 }
