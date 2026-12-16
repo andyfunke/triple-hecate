@@ -1,0 +1,1988 @@
+{
+  "base": "d75ea7dbab94f64a5cd5d47009a13013d362d561",
+  "tests": "f2c748e02e85dddd0b1d6fd4599e623ef83888ce",
+  "reviewed": "f58941c013d33553285ba7b7076f5eff35ee8b4f",
+  "shared_gate_section_sha256": "dd1bee7413e8f7efbfd6c72fdcf69d69bcc09d51087d1b0e52e1980ebd3f186b",
+  "cases_sha256": "f5ac6d046b8119f8861d2228049a4dc6ee2e48dc15d6a0cb0c3be6eb220a36e9",
+  "cases_revision": "f2c748e02e85dddd0b1d6fd4599e623ef83888ce",
+  "blocks": [
+    {
+      "key": "th:78efa3f2c7a37716e15f",
+      "mint_slug": "operators/claude-plugin-marketplace-json/edit-1",
+      "path": ".claude-plugin/marketplace.json",
+      "prior_hunk": [
+        10,
+        10
+      ],
+      "prior_bytes": "e2e309495a8b0c987070139b3ce3ff5b61189d0e334ca012c2bd69305660e0e8",
+      "span": [
+        10,
+        10
+      ],
+      "current_bytes": "494d84b72643206449233454b42e20c86ac5e89434dc4025f40dd9fcf6313e3c",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:162d697ca7c801d20224",
+      "mint_slug": "operators/claude-plugin-plugin-json/edit-2",
+      "path": ".claude-plugin/plugin.json",
+      "prior_hunk": [
+        4,
+        5
+      ],
+      "prior_bytes": "74ad6bc0de91d24802d0dc6950d697ba0c88a852d9c46656f5dcf62e3cb216cd",
+      "span": [
+        4,
+        5
+      ],
+      "current_bytes": "c5fa85d6d9354bc049dd143d578dd9882a0a8e428f9a61aa4fe1fc4abb4cdea5",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:a26dd091f9082e9749b2",
+      "mint_slug": "operators/man-md/edit-3",
+      "path": "MAN.md",
+      "prior_hunk": [
+        3,
+        3
+      ],
+      "prior_bytes": "683de47ff2f219b10f6264986242bb0a7880df172763ead7295ca79a6e5a1457",
+      "span": [
+        3,
+        3
+      ],
+      "current_bytes": "0db50542260c8cf8e4413a49d472109e9f8e73e43e392a6e25173430d5cb38db",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:63f3a9a63b732a3cac46",
+      "mint_slug": "operators/man-md/edit-4",
+      "path": "MAN.md",
+      "prior_hunk": [
+        5,
+        5
+      ],
+      "prior_bytes": "577c7e6957ba660aa4c27c87697a443d12725931641a55345eedcd1bcdacad6d",
+      "span": [
+        5,
+        5
+      ],
+      "current_bytes": "516481d5f55f82cf0185ff43d1e96d8d284271a3aaab97bf28dc853dfd7b5d1a",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:825615e3e3d35c7082ca",
+      "mint_slug": "operators/man-md/edit-5",
+      "path": "MAN.md",
+      "prior_hunk": [
+        7,
+        13
+      ],
+      "prior_bytes": "3c39f15a390d605dffcefb4baf53cf949d2d5b480ac73957c60a8b59fb89941a",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "a7fbad80444985ce6ddf5596f2359f6a59e673a18935cb7ccde8683384b89f95",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:a629e4a19d1ce139771e",
+      "mint_slug": "operators/man-md/edit-6",
+      "path": "MAN.md",
+      "prior_hunk": [
+        15,
+        19
+      ],
+      "prior_bytes": "915a7304606a326d37b57ef2745922b1f11736284548322db1976f0bdd3ac76b",
+      "span": [
+        9,
+        9
+      ],
+      "current_bytes": "5a1a5bf045c32ddefa7386b3df4bdffbe877bfed23ed0eb44981cb9a13a2a176",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:258dc9089d8730bb77f9",
+      "mint_slug": "operators/readme-md/edit-7",
+      "path": "README.md",
+      "prior_hunk": [
+        16,
+        16
+      ],
+      "prior_bytes": "e2b4f51fb01021d418902fd3a52f8d4e49f212649dee5b04857d776ff2afd24e",
+      "span": [
+        16,
+        18
+      ],
+      "current_bytes": "50c27edcdcd503eb6c89a8d795775b83876dfdb143d27ac6d68892c4422c208c",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:aeeeb339eac4741b7ee8",
+      "mint_slug": "operators/readme-md/edit-8",
+      "path": "README.md",
+      "prior_hunk": [
+        20,
+        20
+      ],
+      "prior_bytes": "e03034e3345cb1c2ac1d2c2900a2bc5dba673a094754025fd492ddaa22377ee6",
+      "span": [
+        22,
+        22
+      ],
+      "current_bytes": "221aa08e540b80b32bfe87653ac38e96bf9527a0664ae4df2a4720448750fc06",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:31ec898cce599c751d6e",
+      "mint_slug": "operators/readme-md/edit-9",
+      "path": "README.md",
+      "prior_hunk": [
+        22,
+        22
+      ],
+      "prior_bytes": "8dc2522fef8bf6f88856f1211a8e48508a67f27eeddd5ad863aee1d0ec329ced",
+      "span": [
+        24,
+        24
+      ],
+      "current_bytes": "ac4f236d8940c93c5a33e2cf9dcd885449cf5a503fa8256b15cb69713d5f45c7",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:02f16317e6811a11b253",
+      "mint_slug": "operators/readme-md/edit-10",
+      "path": "README.md",
+      "prior_hunk": [
+        24,
+        24
+      ],
+      "prior_bytes": "353bf7eaba671f54d4a1b6320dbc1372d94b0ff0aa3d7314fdd204deec1735a0",
+      "span": [
+        26,
+        26
+      ],
+      "current_bytes": "7e1a2e84f253ac76c1877f54582f2b5290df71750ffd96253043a6c25fec0fc6",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:b678c9706775bda18f69",
+      "mint_slug": "operators/readme-md/edit-11",
+      "path": "README.md",
+      "prior_hunk": [
+        49,
+        49
+      ],
+      "prior_bytes": "642d5dd877338b9d4ebcdf11ca262770fdfe835c45fec8b32933a3f4a0727ea1",
+      "span": [
+        51,
+        51
+      ],
+      "current_bytes": "72d1ecc34e7958115f13964ed7d23d2788416fa94d2c99c16bedf9f25c5f825d",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:8ff4623f2162ccd20bc6",
+      "mint_slug": "operators/readme-md/edit-12",
+      "path": "README.md",
+      "prior_hunk": [
+        106,
+        106
+      ],
+      "prior_bytes": "1267319e4b5753fd138da6779362adabedad3cc10ad16d734ed162c07a4f6774",
+      "span": [
+        108,
+        108
+      ],
+      "current_bytes": "9773f08b5d8113b2d3ec87f477c2e390e818d77882f61cb429c31460d3455c15",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:5967a65eac6f9013be3c",
+      "mint_slug": "operators/readme-md/edit-13",
+      "path": "README.md",
+      "prior_hunk": [
+        117,
+        117
+      ],
+      "prior_bytes": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "span": null,
+      "current_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "operation": "delete",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:b9d8c7b91f57338ed362",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-14",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        4,
+        4
+      ],
+      "prior_bytes": "20f418673cc183d642438bf4c41a13c142c71488adec66ff9cf72401d133f310",
+      "span": [
+        4,
+        4
+      ],
+      "current_bytes": "8246c0c9ac8682f1e08362503262174402327b4914b7189f71f91254da424998",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:f59ddd58076fd354828a",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-15",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        7,
+        7
+      ],
+      "prior_bytes": "edd1be19d3aa0718fc7a46d48974d5bf969e00c10cdf02643426c67616d42f1c",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "aae7ba2981fc1dc2b152c0a6a0cf9ade2a3c9387dfb2cf382fc336e1c2f3e223",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:95354d4e2e72092345ea",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-16",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        9,
+        9
+      ],
+      "prior_bytes": "83f3aceeb18e61cfc1e2e4d07a490a8df07fc5ad3b4df21e035570163157bf9a",
+      "span": [
+        9,
+        9
+      ],
+      "current_bytes": "0db50542260c8cf8e4413a49d472109e9f8e73e43e392a6e25173430d5cb38db",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:0be3c0028fbd45583b3d",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-17",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        11,
+        13
+      ],
+      "prior_bytes": "e092ed3baf6583b884a503d698cdee4f3feafe03de0cee67c21e23012b933a84",
+      "span": [
+        11,
+        11
+      ],
+      "current_bytes": "516481d5f55f82cf0185ff43d1e96d8d284271a3aaab97bf28dc853dfd7b5d1a",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:0ef6047020fec0719a69",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-18",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        56,
+        57
+      ],
+      "prior_bytes": "c4628bb2cf9614397cc9c6e74d29675e827ee6ec14bed3da4b0d0c53b497ac06",
+      "span": [
+        54,
+        54
+      ],
+      "current_bytes": "611644271727161b2f88bd7765ab02f281e38e4ff90f355dd55141f89b675ad9",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:75997dabee48b24a81bc",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-19",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        105,
+        105
+      ],
+      "prior_bytes": "ebcf3d984a9f26ea248902980ee1fce96f90890e5301ad8c3490137ee33c5cad",
+      "span": [
+        102,
+        102
+      ],
+      "current_bytes": "adda9cae7b34ae3ff9d9903488441cca0f9f3d54b70101f1bbe6cd1226fdc3f7",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:a2ae82bb51734ce75609",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-20",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        117,
+        117
+      ],
+      "prior_bytes": "5a181ce15d66b3618c65d59c29c93bc39b9b67fe740a3fd857f197c16133449b",
+      "span": [
+        114,
+        114
+      ],
+      "current_bytes": "ae261b13063c56023f2e235120bd2aba91e81bf42cf76bee52849d3c195a3374",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:96040dfa379cda6bd613",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-21",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        120,
+        123
+      ],
+      "prior_bytes": "f759f186675753f455528fceb672bf2be9e5e463888d2ac024c89e9fb4d06339",
+      "span": [
+        117,
+        117
+      ],
+      "current_bytes": "03e248da31144d6c5fb2d99b1c78e214ea85b28c6d3e8e27b3204f364d4c67ab",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:a729e1078f8ca809d5ba",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-22",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        139,
+        139
+      ],
+      "prior_bytes": "eb378de206be2bf533e53a77513852380d380dfa1c918d93872a51f0b3e2d52a",
+      "span": [
+        133,
+        135
+      ],
+      "current_bytes": "d9680ac51f1222e9a2679029308df397707abc6ed6c95ca495c627281a77b640",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:d3ae91fbf4cef12c368b",
+      "mint_slug": "operators/skills-triple-hecate-skill-md/edit-23",
+      "path": "skills/triple-hecate/SKILL.md",
+      "prior_hunk": [
+        178,
+        179
+      ],
+      "prior_bytes": "28e5c120a5fc738907e055c8134167bbf006b42e85d926a66a508f9a4f1acb99",
+      "span": [
+        174,
+        175
+      ],
+      "current_bytes": "d5dff56512e5d34170614edaa99bde8f67f8f0d9a4aff21b4fe1e29a0ce203ff",
+      "operation": "replace",
+      "reason": "synchronize published invocation and ownership"
+    },
+    {
+      "key": "th:7906482825fb4d842da9",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-24",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        3,
+        3
+      ],
+      "prior_bytes": "feabfcd2729337e5fbb0c9427c2d85c9ac50f403473ee69807b8ecb5e52fefc6",
+      "span": [
+        3,
+        3
+      ],
+      "current_bytes": "2881668009323240f975969387a31f7c380db473f991c7fbb2e89ddd88c02897",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:416cb7c0e890a8587301",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-25",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        7,
+        7
+      ],
+      "prior_bytes": "83f3aceeb18e61cfc1e2e4d07a490a8df07fc5ad3b4df21e035570163157bf9a",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "0db50542260c8cf8e4413a49d472109e9f8e73e43e392a6e25173430d5cb38db",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:ef18c89d805d8b8d5eed",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-26",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        9,
+        11
+      ],
+      "prior_bytes": "e092ed3baf6583b884a503d698cdee4f3feafe03de0cee67c21e23012b933a84",
+      "span": [
+        9,
+        9
+      ],
+      "current_bytes": "516481d5f55f82cf0185ff43d1e96d8d284271a3aaab97bf28dc853dfd7b5d1a",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:944135d0815bd2254931",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-27",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        27,
+        27
+      ],
+      "prior_bytes": "65269d27c175a0a410d3be850995a75aeb994b838696632f1c97cc9b0c52e94d",
+      "span": [
+        25,
+        25
+      ],
+      "current_bytes": "927d9e743d641447fb573c01b52e070fca3f2d704a17913c2eaccf6675d9feb5",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:ba9b8d1ab1a09b33f57d",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-28",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        41,
+        41
+      ],
+      "prior_bytes": "2ef5a5f639ca967c170f9195120a0be42dcec8c7863e5a09266e60e165983569",
+      "span": [
+        39,
+        39
+      ],
+      "current_bytes": "c144342e2a728e0f4a1a5d4d9be9f6241b387f65d8134de55129066dd8000aad",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:15c000d6bcabd55b0b70",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-29",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        43,
+        43
+      ],
+      "prior_bytes": "623e18fc2152228c7f2195651cd3f654ca08fe52fac1b322287d73fd259a10ed",
+      "span": [
+        41,
+        41
+      ],
+      "current_bytes": "f0f119876851c512e043a437a088231d93a138eba435abd4b81eac599ff48b84",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:5fa6ee775585d400ccd2",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-30",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        46,
+        47
+      ],
+      "prior_bytes": "883f477c7e406e8ed07104a994b74270511a48494e3ffb7db8a5cae5f796eb90",
+      "span": [
+        44,
+        45
+      ],
+      "current_bytes": "c417cc69ea6fee1e27e077e135ea08b6efc2072bd343ba7a6a5faf73d0f32b86",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:b2e83dedd134804fffc5",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-31",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        49,
+        49
+      ],
+      "prior_bytes": "2471813664efd434cb976d84ec84642bf5f4a6691a10ba0c150dddc627c31731",
+      "span": [
+        47,
+        47
+      ],
+      "current_bytes": "0d83e35a8df2e9f71225cd8eea0fe7602530baf994eb95673feaf17c3cd6be53",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:2fe5e8501e3e44c6d431",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-32",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        92,
+        92
+      ],
+      "prior_bytes": "0d22d4460d735895dcdc7e488984e8a16c8d6d4746a06be1d8e8f62586d41e35",
+      "span": [
+        90,
+        90
+      ],
+      "current_bytes": "9f385c2d1f6cdc22dae815fca71952f403818275919283d8ae78d01e07a6a7c6",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:e06e48327af8aee46173",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-33",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        94,
+        94
+      ],
+      "prior_bytes": "c71725329b13db6958bd4c6d9e516f1c860b95d2877c1ba233eca2240b304507",
+      "span": [
+        92,
+        92
+      ],
+      "current_bytes": "fd6d61a2ce8b9a880a41fb533723fc868c589f68184738f8e2333633c1836296",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:8c2a81209d24efd58d3d",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-34",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        112,
+        112
+      ],
+      "prior_bytes": "94416032beea216077822092c349ad2983d25f98c3f35f852ec282555547ce09",
+      "span": [
+        110,
+        110
+      ],
+      "current_bytes": "f818f5afa5dd31ff6adb4088159cf0dfe7c5dde4d5c0496ab8fde212f1ff6162",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d995b3e6c04ea489049f",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-35",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        114,
+        114
+      ],
+      "prior_bytes": "4fd01cade63f83097d51d45327fe98671e01d3933887871806831d34c0ffc2e8",
+      "span": [
+        112,
+        112
+      ],
+      "current_bytes": "a3eaacc919893e0ab718a4884c2d72cea3a5427aa6c9f04ef917999799ba486c",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:1a664d7c29ae6ced0805",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-36",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        115,
+        116
+      ],
+      "current_bytes": "dd0d1527f45e04557f5f7d5e32d10835c992b47d5b49380e509c84a5a99087e1",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:01d99774aba91f957c4b",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-37",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        117,
+        118
+      ],
+      "current_bytes": "912fca05a1338680b03500f373a8de97fc62f9aaeb1fcd44bb17ea1d783a61c1",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:bfb7a79386e675b3872f",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-38",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        119,
+        120
+      ],
+      "current_bytes": "f85cb403dbc8156e12e89d3ede39c079d8b93e78ed7b2bcc7e3b7f5fde72f5cf",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:a396d9d888f43571e80d",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-39",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        121,
+        122
+      ],
+      "current_bytes": "6f3fa63d669aa6926f111f1f1ff484bec75031d0a6cfe17bf00fe6c05bccd3bf",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:c3b28fe851d84659feb0",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-40",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        123,
+        124
+      ],
+      "current_bytes": "86ccc276d84ae29017783527fc6d9556bef93b312762ecf3af1e9c509acd871f",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d31402d2b66354bc838f",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-41",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        125,
+        125
+      ],
+      "current_bytes": "b0ddb8fb524bbe795299852ffde16a0a01684c4d36de067ad666b397dcb79f26",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:fac426f02d8644d5ea4c",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-42",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        126,
+        126
+      ],
+      "current_bytes": "9c5fdbd6ea6a74bb650398e9ffd9901c8467de509e49f7e2cfef39e00cbea60d",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:438d1bcc841d4ad8854f",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-43",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        127,
+        127
+      ],
+      "current_bytes": "126e2c20e8208a86c00b95c6e00045adef03c06357dcd12ea8fed17b21cdbefb",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:80a68730010dc226e480",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-44",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        128,
+        128
+      ],
+      "current_bytes": "9482e6c34f88583f2d06d83841899fb7aba592788a82a21c57a1ceb68248b3a4",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:681e60973eb5a6ba2d98",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-45",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        129,
+        129
+      ],
+      "current_bytes": "a4c830414d4f8e13f4c89f5d7e4a9b4d661e0de94c34cd3c1cd878ea6d484839",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:34a9cc610f54ceae89b1",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-46",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        130,
+        131
+      ],
+      "current_bytes": "70508b706211b1b59937a7eca5d1cf0c9a163a960dc4d9053c00687df25b51ea",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:4a1ee2ecf2d2ce044c11",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-47",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        132,
+        133
+      ],
+      "current_bytes": "cc8b79bfa2e8b7b2f19edc933689ed39f60d610923f1ef9f7b65a06bb2824fd5",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:7e7d51ce434e5f8670af",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-48",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        134,
+        135
+      ],
+      "current_bytes": "3a121617d83ebec5e7663017026495a9deebeffd4b0c396b445ce90ad1209794",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:f4af0469d96f830e619a",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-49",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        136,
+        137
+      ],
+      "current_bytes": "235a3a12ffc01fe7cf0b47a7972b7650f283f5a8daa68d39956e85d03b6587e1",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:b2f26fb4924266a49581",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-50",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        138,
+        139
+      ],
+      "current_bytes": "2f3e4e897673789873c8747c44e907f34933d2ab182bed2f00a8280cdbbf984d",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:3beeea91cb6c525e53b0",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-51",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        140,
+        141
+      ],
+      "current_bytes": "3f510642202f9b312a76dd65a0d94c08773ea666f7fad49433a19251578ed794",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:4fc93053f4ce0df59116",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-52",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        142,
+        142
+      ],
+      "current_bytes": "ee78af2e8ace4f009e2b9cea6db0e4450df9e6d362c59b316721b64209058dc2",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:b024c75596a8a77f73a6",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-53",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        225,
+        225
+      ],
+      "prior_bytes": "9e62ee86c5de0033b46af1b12e16935b5964ee818128ceda085227b7fb8f4f1d",
+      "span": [
+        251,
+        251
+      ],
+      "current_bytes": "90b079392032e9ebbdd68188aba0df71eaf18145b19be00214f6c959b69924fd",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:73b9382f179d4d3fe6a1",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-54",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        236,
+        236
+      ],
+      "prior_bytes": "6ca740fc8b4fba7fd2df1ffef97353cdee5aab938e5e764a59f3daf75625027e",
+      "span": [
+        262,
+        262
+      ],
+      "current_bytes": "b6f4c86f545dadb82044c604434356f8085fa85fb7452384e4661adceb4f913e",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:784881fd1d92d73efa3a",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-55",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        240,
+        240
+      ],
+      "prior_bytes": "a13f3ae3cd7cde8a7fc64abdb9fa648bc1b960533c967e7bdb47416a98e7e46a",
+      "span": [
+        266,
+        267
+      ],
+      "current_bytes": "8d748b6212c73eb861275de8895a73e946a77e241ce1604e5552a97a70688ebf",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:2ef418cc3ae1552bd98a",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-56",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        276,
+        276
+      ],
+      "current_bytes": "69e1b93b585955ce7d444176bf2cdca8cf1652533d9bb4217e973e459069f2ad",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:6f34c78d5ff89315bb72",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-57",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        251,
+        251
+      ],
+      "prior_bytes": "85e489aee6f004e10e3531947c5984a4ccffba585ea9831fdb0dd3b8d3e16d51",
+      "span": [
+        279,
+        279
+      ],
+      "current_bytes": "3e04293adc1078cee8aa5e7687ca3a4000c231bc89cd8a6daf88e7bc7a607005",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:861210e5c3ad7e7bbdef",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-58",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        284,
+        284
+      ],
+      "current_bytes": "60a58b7f1251a871a5ca9ccafc0f58b6ddb66822af36292c6ada7768f2aa7a62",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:54796b8de5f80a8915c6",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-59",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        261,
+        261
+      ],
+      "prior_bytes": "a249129e3fcae6428985109bb95762ad6c703f97c8e2e1f87fb91d95bb0c0768",
+      "span": [
+        290,
+        290
+      ],
+      "current_bytes": "0ea5482df7c0ff16886a43c775d34911b793ca5755f61d1771326ecdd9f9040f",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:be75bd5987dfc33dbff4",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-60",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        284,
+        284
+      ],
+      "prior_bytes": "437e0a88e909d1872795cf4735631541c0738107001c90ec6ab335fe24ea562e",
+      "span": [
+        313,
+        313
+      ],
+      "current_bytes": "496832b89810c7f5b29289e2a9c68e1046705b1f8017543d2bac581291216ea4",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:7281f459f9e900acbd3e",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-61",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        287,
+        287
+      ],
+      "prior_bytes": "0859969e1b22b973cc3d958635b6e918618b2d07687747d037e3b128ba2774ad",
+      "span": [
+        316,
+        316
+      ],
+      "current_bytes": "3d402b8abe9bba348a006a567d898821dc3bc26a435f54cc87dce0bc049f4f82",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:4cd3b51b535508480b41",
+      "mint_slug": "operators/skills-triple-hecate-references-triple-hecate-md/edit-62",
+      "path": "skills/triple-hecate/references/triple_hecate.md",
+      "prior_hunk": [
+        292,
+        292
+      ],
+      "prior_bytes": "057aa57c76af70e2375ee10a77b071116c166bc758987ca9900394fa61140ab2",
+      "span": [
+        321,
+        321
+      ],
+      "current_bytes": "391f181e8601b4156e8316386cd59cb62211369a7fcea5c5ee56388073b74f17",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:adac68ece2730044c924",
+      "mint_slug": "operators/tests-cases-md/edit-63",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        1,
+        2
+      ],
+      "current_bytes": "ed7723640009bcfbae8795eac3f2d6814d888a910032da7081776d547b4ee752",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:4ebf12d881ee72234423",
+      "mint_slug": "operators/tests-cases-md/edit-64",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        3,
+        4
+      ],
+      "current_bytes": "52ba97a1242b75b2ec65bad5227885fedd2ab237499f523f140ed1a4c1d090fb",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:0cabd98f204a57b662fb",
+      "mint_slug": "operators/tests-cases-md/edit-65",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        5,
+        6
+      ],
+      "current_bytes": "5dfac54befb7bac604a6e2863d3c64415753fa0fbee56cbd55d7ecee865f7b76",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:41b4cd57e0e1a7d126fc",
+      "mint_slug": "operators/tests-cases-md/edit-66",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "4cc2cc6f5c0fab24c1064aa75f2772a21d50515255a2f03826b48282ee21ee2f",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:d61a2ecf145b46a84750",
+      "mint_slug": "operators/tests-cases-md/edit-67",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        8,
+        8
+      ],
+      "current_bytes": "d8f683ca7bf024ef60954e7ff0a0d9d090ef56c31009d84841d44482caae66ba",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:529a45e0086cb36c279d",
+      "mint_slug": "operators/tests-cases-md/edit-68",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        9,
+        9
+      ],
+      "current_bytes": "c00c66fa3fe9576d9da8c23a9c3d3e56f65d43f7427b33f169057294683f8115",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:7ffb175eab20f718e4a0",
+      "mint_slug": "operators/tests-cases-md/edit-69",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        10,
+        10
+      ],
+      "current_bytes": "7922fe910e42a1e12261f36a4eaecf1bd5e6eb914dd751358d3380c5f10ae2f3",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:e0e6d993b75c9887ace2",
+      "mint_slug": "operators/tests-cases-md/edit-70",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        11,
+        11
+      ],
+      "current_bytes": "86bbcc3e9a753e369515e7faa478cfeeb7369c0dcbaa004ae2038a445aacfdfb",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:645fc5dcd3269c689f8c",
+      "mint_slug": "operators/tests-cases-md/edit-71",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        12,
+        12
+      ],
+      "current_bytes": "af7fb5103c58b7ca625444356910a06b3927009eda1223023fc801b0e29f068a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:e0647e45786834e0c635",
+      "mint_slug": "operators/tests-cases-md/edit-72",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        13,
+        13
+      ],
+      "current_bytes": "3b8f28f30dbad58360fdb92c9c839f23d156a9d45f4b26fc28ecd015d6b0e62f",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:b6d1c84afca58bb3081e",
+      "mint_slug": "operators/tests-cases-md/edit-73",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        14,
+        14
+      ],
+      "current_bytes": "71b92f04a051b7ebbc3ba20221fc05b3bcb890f0353b09006de01207e132f6c5",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:9be708b2bba49c4c2fd1",
+      "mint_slug": "operators/tests-cases-md/edit-74",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        15,
+        15
+      ],
+      "current_bytes": "cf6f896e795a7b6ba5ce52ae7faf3c8400b14bf5a9c2c28efab572dd5c0abe6a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:f4186eff72c2307950aa",
+      "mint_slug": "operators/tests-cases-md/edit-75",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        16,
+        16
+      ],
+      "current_bytes": "c5e98479aa999145897e6795e7fb0db07fd94f788093281d7634b320b4580136",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:b2bc8b28d4b685002b61",
+      "mint_slug": "operators/tests-cases-md/edit-76",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        17,
+        17
+      ],
+      "current_bytes": "4895c36ec6265efac36609d3e95ed779161c96cee4b0253e0761172e89e7205a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:f7ace8424e37e2dfb898",
+      "mint_slug": "operators/tests-cases-md/edit-77",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        18,
+        18
+      ],
+      "current_bytes": "5481daf800debb753e63266b932f351b982e62d93302b1128f5440067784a662",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:b6e0e0b6b5caaa1bbb9f",
+      "mint_slug": "operators/tests-cases-md/edit-78",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        19,
+        19
+      ],
+      "current_bytes": "7319ca1a83afd4b4882d0bd3ddb3db766857d0c2ddd3cf7aa8519d90c3ab7c74",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:a203c3a43abec8aac9df",
+      "mint_slug": "operators/tests-cases-md/edit-79",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        20,
+        20
+      ],
+      "current_bytes": "29df54198b783d9c430f5d45c8763a479f9540f66f718decbab71d6c8a0b912a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:9cb32f4772c95c4b725d",
+      "mint_slug": "operators/tests-cases-md/edit-80",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        21,
+        21
+      ],
+      "current_bytes": "0bc45c1ff6f57bbf1cde71ef6e5487980d5ac3c77779db0db2d9e61565cec3b3",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:8b0275a26e723dfa519a",
+      "mint_slug": "operators/tests-cases-md/edit-81",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        22,
+        22
+      ],
+      "current_bytes": "843bdedff8668d40c3fcafbe3db168c27104e56f5de98a1da018b7bff1004883",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:a8986fa2f35fee22b216",
+      "mint_slug": "operators/tests-cases-md/edit-82",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        23,
+        23
+      ],
+      "current_bytes": "a343168402956d74b97ca0798bf793c1de517ce8a357084095ba57b81e456a9c",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:3214ed94d765f4cc9d9a",
+      "mint_slug": "operators/tests-cases-md/edit-83",
+      "path": "tests/cases.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        24,
+        24
+      ],
+      "current_bytes": "c61924d2b4ea9dda56abad0e954acd5acde0e8bf1edb3c2101b8a3107e7188b3",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:ffad09b2346480eb50fd",
+      "mint_slug": "operators/tests-test-distribution-py/edit-84",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        1,
+        5
+      ],
+      "current_bytes": "a5537794f4972c39d860a786ed2c66f4886100622e631604d1acddaa06f1f12c",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:6d28ed32cea14fefa034",
+      "mint_slug": "operators/tests-test-distribution-py/edit-85",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        6,
+        12
+      ],
+      "current_bytes": "75be2dce44dde0bc4f1f8f605a088b2245a062556066ff380a427b6f2c394ebf",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:3edb1da20ba8cda12eba",
+      "mint_slug": "operators/tests-test-distribution-py/edit-86",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        13,
+        16
+      ],
+      "current_bytes": "3b0aac7f41202b0e7001abf11ce3637919dd022a49c83d6b9e5c71df8e43d4d6",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:2b5b46d8d173ffddb4d0",
+      "mint_slug": "operators/tests-test-distribution-py/edit-87",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        17,
+        24
+      ],
+      "current_bytes": "5b3fc471615fdab2b5181b15e054ef914557ba0c4213eddf9664f89521b60d54",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:06ecd9d39353728a5508",
+      "mint_slug": "operators/tests-test-distribution-py/edit-88",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        25,
+        32
+      ],
+      "current_bytes": "f8db84cd04481533dac123176c4d1fea5d3e89c934eb934c40b2f5ee0e80c820",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:0df9a19837eb25e4e35c",
+      "mint_slug": "operators/tests-test-distribution-py/edit-89",
+      "path": "tests/test_distribution.py",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        33,
+        37
+      ],
+      "current_bytes": "513ec09672e9aef84b5878a307116b7e409cfc706d060358ba42d70e22cae70a",
+      "operation": "insert",
+      "reason": "freeze behavioral and packaging controls"
+    },
+    {
+      "key": "th:88b5bb2fddcf4930030b",
+      "mint_slug": "operators/triple-hecate-md/edit-90",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        3,
+        3
+      ],
+      "prior_bytes": "feabfcd2729337e5fbb0c9427c2d85c9ac50f403473ee69807b8ecb5e52fefc6",
+      "span": [
+        3,
+        3
+      ],
+      "current_bytes": "2881668009323240f975969387a31f7c380db473f991c7fbb2e89ddd88c02897",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:8158957cd0604be80f5a",
+      "mint_slug": "operators/triple-hecate-md/edit-91",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        7,
+        7
+      ],
+      "prior_bytes": "83f3aceeb18e61cfc1e2e4d07a490a8df07fc5ad3b4df21e035570163157bf9a",
+      "span": [
+        7,
+        7
+      ],
+      "current_bytes": "0db50542260c8cf8e4413a49d472109e9f8e73e43e392a6e25173430d5cb38db",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:24de27d3dccfb582d543",
+      "mint_slug": "operators/triple-hecate-md/edit-92",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        9,
+        11
+      ],
+      "prior_bytes": "e092ed3baf6583b884a503d698cdee4f3feafe03de0cee67c21e23012b933a84",
+      "span": [
+        9,
+        9
+      ],
+      "current_bytes": "516481d5f55f82cf0185ff43d1e96d8d284271a3aaab97bf28dc853dfd7b5d1a",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:e0f9a43ade40affdcc74",
+      "mint_slug": "operators/triple-hecate-md/edit-93",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        27,
+        27
+      ],
+      "prior_bytes": "65269d27c175a0a410d3be850995a75aeb994b838696632f1c97cc9b0c52e94d",
+      "span": [
+        25,
+        25
+      ],
+      "current_bytes": "927d9e743d641447fb573c01b52e070fca3f2d704a17913c2eaccf6675d9feb5",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:9244dd592c88ee81913d",
+      "mint_slug": "operators/triple-hecate-md/edit-94",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        41,
+        41
+      ],
+      "prior_bytes": "2ef5a5f639ca967c170f9195120a0be42dcec8c7863e5a09266e60e165983569",
+      "span": [
+        39,
+        39
+      ],
+      "current_bytes": "c144342e2a728e0f4a1a5d4d9be9f6241b387f65d8134de55129066dd8000aad",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:49312ee04d600212765a",
+      "mint_slug": "operators/triple-hecate-md/edit-95",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        43,
+        43
+      ],
+      "prior_bytes": "623e18fc2152228c7f2195651cd3f654ca08fe52fac1b322287d73fd259a10ed",
+      "span": [
+        41,
+        41
+      ],
+      "current_bytes": "f0f119876851c512e043a437a088231d93a138eba435abd4b81eac599ff48b84",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:8ba031f7a4f3d7949774",
+      "mint_slug": "operators/triple-hecate-md/edit-96",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        46,
+        47
+      ],
+      "prior_bytes": "883f477c7e406e8ed07104a994b74270511a48494e3ffb7db8a5cae5f796eb90",
+      "span": [
+        44,
+        45
+      ],
+      "current_bytes": "c417cc69ea6fee1e27e077e135ea08b6efc2072bd343ba7a6a5faf73d0f32b86",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:0d937887e93b0ae66278",
+      "mint_slug": "operators/triple-hecate-md/edit-97",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        49,
+        49
+      ],
+      "prior_bytes": "2471813664efd434cb976d84ec84642bf5f4a6691a10ba0c150dddc627c31731",
+      "span": [
+        47,
+        47
+      ],
+      "current_bytes": "0d83e35a8df2e9f71225cd8eea0fe7602530baf994eb95673feaf17c3cd6be53",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:6818ab7f5083e4209d80",
+      "mint_slug": "operators/triple-hecate-md/edit-98",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        92,
+        92
+      ],
+      "prior_bytes": "0d22d4460d735895dcdc7e488984e8a16c8d6d4746a06be1d8e8f62586d41e35",
+      "span": [
+        90,
+        90
+      ],
+      "current_bytes": "9f385c2d1f6cdc22dae815fca71952f403818275919283d8ae78d01e07a6a7c6",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:4b978e95cdcf8056bf8f",
+      "mint_slug": "operators/triple-hecate-md/edit-99",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        94,
+        94
+      ],
+      "prior_bytes": "c71725329b13db6958bd4c6d9e516f1c860b95d2877c1ba233eca2240b304507",
+      "span": [
+        92,
+        92
+      ],
+      "current_bytes": "fd6d61a2ce8b9a880a41fb533723fc868c589f68184738f8e2333633c1836296",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:ae75c87a27b3368f6b0f",
+      "mint_slug": "operators/triple-hecate-md/edit-100",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        112,
+        112
+      ],
+      "prior_bytes": "94416032beea216077822092c349ad2983d25f98c3f35f852ec282555547ce09",
+      "span": [
+        110,
+        110
+      ],
+      "current_bytes": "f818f5afa5dd31ff6adb4088159cf0dfe7c5dde4d5c0496ab8fde212f1ff6162",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:048dfe00b5ea4a9bbf1b",
+      "mint_slug": "operators/triple-hecate-md/edit-101",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        114,
+        114
+      ],
+      "prior_bytes": "4fd01cade63f83097d51d45327fe98671e01d3933887871806831d34c0ffc2e8",
+      "span": [
+        112,
+        112
+      ],
+      "current_bytes": "a3eaacc919893e0ab718a4884c2d72cea3a5427aa6c9f04ef917999799ba486c",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:160ae3ad931a5fc2b4f2",
+      "mint_slug": "operators/triple-hecate-md/edit-102",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        115,
+        116
+      ],
+      "current_bytes": "dd0d1527f45e04557f5f7d5e32d10835c992b47d5b49380e509c84a5a99087e1",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:66338ffafcb896bafe41",
+      "mint_slug": "operators/triple-hecate-md/edit-103",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        117,
+        118
+      ],
+      "current_bytes": "912fca05a1338680b03500f373a8de97fc62f9aaeb1fcd44bb17ea1d783a61c1",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:418daa3df37b10da816a",
+      "mint_slug": "operators/triple-hecate-md/edit-104",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        119,
+        120
+      ],
+      "current_bytes": "f85cb403dbc8156e12e89d3ede39c079d8b93e78ed7b2bcc7e3b7f5fde72f5cf",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:bd8b35287bf3983ec6a5",
+      "mint_slug": "operators/triple-hecate-md/edit-105",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        121,
+        122
+      ],
+      "current_bytes": "6f3fa63d669aa6926f111f1f1ff484bec75031d0a6cfe17bf00fe6c05bccd3bf",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:630667297718526dbfa3",
+      "mint_slug": "operators/triple-hecate-md/edit-106",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        123,
+        124
+      ],
+      "current_bytes": "86ccc276d84ae29017783527fc6d9556bef93b312762ecf3af1e9c509acd871f",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:09bd5b129747f28cd550",
+      "mint_slug": "operators/triple-hecate-md/edit-107",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        125,
+        125
+      ],
+      "current_bytes": "b0ddb8fb524bbe795299852ffde16a0a01684c4d36de067ad666b397dcb79f26",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:ad2eeff611b9b9dd8131",
+      "mint_slug": "operators/triple-hecate-md/edit-108",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        126,
+        126
+      ],
+      "current_bytes": "9c5fdbd6ea6a74bb650398e9ffd9901c8467de509e49f7e2cfef39e00cbea60d",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:2ec09679dd5840057a0f",
+      "mint_slug": "operators/triple-hecate-md/edit-109",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        127,
+        127
+      ],
+      "current_bytes": "126e2c20e8208a86c00b95c6e00045adef03c06357dcd12ea8fed17b21cdbefb",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:2a8d02783618c672ed6d",
+      "mint_slug": "operators/triple-hecate-md/edit-110",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        128,
+        128
+      ],
+      "current_bytes": "9482e6c34f88583f2d06d83841899fb7aba592788a82a21c57a1ceb68248b3a4",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:9553d6f0bb2c4310946b",
+      "mint_slug": "operators/triple-hecate-md/edit-111",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        129,
+        129
+      ],
+      "current_bytes": "a4c830414d4f8e13f4c89f5d7e4a9b4d661e0de94c34cd3c1cd878ea6d484839",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d1f7f631c42b673bfc26",
+      "mint_slug": "operators/triple-hecate-md/edit-112",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        130,
+        131
+      ],
+      "current_bytes": "70508b706211b1b59937a7eca5d1cf0c9a163a960dc4d9053c00687df25b51ea",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:43f6f03bf719b6993992",
+      "mint_slug": "operators/triple-hecate-md/edit-113",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        132,
+        133
+      ],
+      "current_bytes": "cc8b79bfa2e8b7b2f19edc933689ed39f60d610923f1ef9f7b65a06bb2824fd5",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:be13f490afb74afdeec1",
+      "mint_slug": "operators/triple-hecate-md/edit-114",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        134,
+        135
+      ],
+      "current_bytes": "3a121617d83ebec5e7663017026495a9deebeffd4b0c396b445ce90ad1209794",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:fb8b0c8135f8e78425ed",
+      "mint_slug": "operators/triple-hecate-md/edit-115",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        136,
+        137
+      ],
+      "current_bytes": "235a3a12ffc01fe7cf0b47a7972b7650f283f5a8daa68d39956e85d03b6587e1",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:aaa3118977b3f6dae6a3",
+      "mint_slug": "operators/triple-hecate-md/edit-116",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        138,
+        139
+      ],
+      "current_bytes": "2f3e4e897673789873c8747c44e907f34933d2ab182bed2f00a8280cdbbf984d",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d72e57f4a90273afac3b",
+      "mint_slug": "operators/triple-hecate-md/edit-117",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        140,
+        141
+      ],
+      "current_bytes": "3f510642202f9b312a76dd65a0d94c08773ea666f7fad49433a19251578ed794",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:2b7dfa744dff075e4022",
+      "mint_slug": "operators/triple-hecate-md/edit-118",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        142,
+        142
+      ],
+      "current_bytes": "ee78af2e8ace4f009e2b9cea6db0e4450df9e6d362c59b316721b64209058dc2",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:24c9b7980c339ba3eb05",
+      "mint_slug": "operators/triple-hecate-md/edit-119",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        225,
+        225
+      ],
+      "prior_bytes": "9e62ee86c5de0033b46af1b12e16935b5964ee818128ceda085227b7fb8f4f1d",
+      "span": [
+        251,
+        251
+      ],
+      "current_bytes": "90b079392032e9ebbdd68188aba0df71eaf18145b19be00214f6c959b69924fd",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d085d875010d2ace0541",
+      "mint_slug": "operators/triple-hecate-md/edit-120",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        236,
+        236
+      ],
+      "prior_bytes": "6ca740fc8b4fba7fd2df1ffef97353cdee5aab938e5e764a59f3daf75625027e",
+      "span": [
+        262,
+        262
+      ],
+      "current_bytes": "b6f4c86f545dadb82044c604434356f8085fa85fb7452384e4661adceb4f913e",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d8f6ca87f6ea151e3f05",
+      "mint_slug": "operators/triple-hecate-md/edit-121",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        240,
+        240
+      ],
+      "prior_bytes": "a13f3ae3cd7cde8a7fc64abdb9fa648bc1b960533c967e7bdb47416a98e7e46a",
+      "span": [
+        266,
+        267
+      ],
+      "current_bytes": "8d748b6212c73eb861275de8895a73e946a77e241ce1604e5552a97a70688ebf",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:d393889e4e6167ffe6c0",
+      "mint_slug": "operators/triple-hecate-md/edit-122",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        276,
+        276
+      ],
+      "current_bytes": "69e1b93b585955ce7d444176bf2cdca8cf1652533d9bb4217e973e459069f2ad",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:f94d9921c918a4bf41f0",
+      "mint_slug": "operators/triple-hecate-md/edit-123",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        251,
+        251
+      ],
+      "prior_bytes": "85e489aee6f004e10e3531947c5984a4ccffba585ea9831fdb0dd3b8d3e16d51",
+      "span": [
+        279,
+        279
+      ],
+      "current_bytes": "3e04293adc1078cee8aa5e7687ca3a4000c231bc89cd8a6daf88e7bc7a607005",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:3a541c803ceb395e61f1",
+      "mint_slug": "operators/triple-hecate-md/edit-124",
+      "path": "triple_hecate.md",
+      "prior_hunk": null,
+      "prior_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "span": [
+        284,
+        284
+      ],
+      "current_bytes": "60a58b7f1251a871a5ca9ccafc0f58b6ddb66822af36292c6ada7768f2aa7a62",
+      "operation": "insert",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:5341eef39f38781198a5",
+      "mint_slug": "operators/triple-hecate-md/edit-125",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        261,
+        261
+      ],
+      "prior_bytes": "a249129e3fcae6428985109bb95762ad6c703f97c8e2e1f87fb91d95bb0c0768",
+      "span": [
+        290,
+        290
+      ],
+      "current_bytes": "0ea5482df7c0ff16886a43c775d34911b793ca5755f61d1771326ecdd9f9040f",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:cb14216a517143e62e6e",
+      "mint_slug": "operators/triple-hecate-md/edit-126",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        284,
+        284
+      ],
+      "prior_bytes": "437e0a88e909d1872795cf4735631541c0738107001c90ec6ab335fe24ea562e",
+      "span": [
+        313,
+        313
+      ],
+      "current_bytes": "496832b89810c7f5b29289e2a9c68e1046705b1f8017543d2bac581291216ea4",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:9169f081673841eadb4a",
+      "mint_slug": "operators/triple-hecate-md/edit-127",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        287,
+        287
+      ],
+      "prior_bytes": "0859969e1b22b973cc3d958635b6e918618b2d07687747d037e3b128ba2774ad",
+      "span": [
+        316,
+        316
+      ],
+      "current_bytes": "3d402b8abe9bba348a006a567d898821dc3bc26a435f54cc87dce0bc049f4f82",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    },
+    {
+      "key": "th:88d6152e0013d0cbdebe",
+      "mint_slug": "operators/triple-hecate-md/edit-128",
+      "path": "triple_hecate.md",
+      "prior_hunk": [
+        292,
+        292
+      ],
+      "prior_bytes": "057aa57c76af70e2375ee10a77b071116c166bc758987ca9900394fa61140ab2",
+      "span": [
+        321,
+        321
+      ],
+      "current_bytes": "391f181e8601b4156e8316386cd59cb62211369a7fcea5c5ee56388073b74f17",
+      "operation": "replace",
+      "reason": "supersede optional tiers and enforce evidenced nullity and admission"
+    }
+  ]
+}
