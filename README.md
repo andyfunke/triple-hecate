@@ -77,6 +77,18 @@ This installs Supergit if missing and shares it across both consumers in the sam
 npx --yes github:andyfunke/supergit triple-hecate
 ```
 
+**Update with Supergit** · Choose the command for your installation. The updater checks for the newest stable release compatible with both installed consumers. This release accepts Supergit 1.1.0 through the rest of 1.x.
+
+```sh
+# Codex project
+npx --yes github:andyfunke/supergit triple-hecate --update
+
+# Claude Code
+npx --yes github:andyfunke/supergit triple-hecate --update --claude
+```
+
+Use Node 20+ and Git. Restart Claude Code after updating. A plain consumer-only update can leave Supergit behind. See [how paired updates work](https://github.com/andyfunke/supergit#update-a-dependent-skill).
+
 **claude.ai and the Claude desktop app**
 
 Go to **Customize → Plugins → Add → Add marketplace** and enter `andyfunke/supergit`, then select Triple Hecate.
