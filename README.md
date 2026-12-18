@@ -27,7 +27,7 @@ The [software categories](skills/triple-hecate/references/legacy/three-tier-doct
 
 ## Start every pass with the hashkey doctrine
 
-[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). Install its skill once alongside this one. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
+[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). The installers below bring in Supergit automatically. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
 
 For the optional legacy Python commands, install the shared package in your virtual environment with `python3 -m pip install -r requirements.txt`.
 
@@ -66,18 +66,20 @@ This repository is also a Claude plugin and its own marketplace. The skill is in
 **Claude Code**
 
 ```bash
-claude plugin marketplace add andyfunke/supergit
-claude plugin install supergit@supergit
-claude plugin marketplace add andyfunke/triple-hecate
+claude plugin install triple-hecate --marketplace andyfunke/supergit
 ```
 
-```bash
-claude plugin install triple-hecate@triple-hecate
+This installs Supergit if missing and shares it across both consumers in the same scope. For an existing `triple-hecate@triple-hecate` installation, keep that plugin ID. Register `andyfunke/supergit` with `claude plugin marketplace add`, refresh the original marketplace and rerun the original install command. Avoid enabling two copies of the consumer.
+
+**Codex project** · Run from the project root to install missing skills and maintain `skills-lock.json`.
+
+```sh
+npx --yes github:andyfunke/supergit triple-hecate
 ```
 
 **claude.ai and the Claude desktop app**
 
-Go to **Customize → Plugins → Add → Add marketplace** and enter `andyfunke/triple-hecate`.
+Go to **Customize → Plugins → Add → Add marketplace** and enter `andyfunke/supergit`, then select Triple Hecate.
 
 The skill bundles a copy of this specification. It adds two rules that matter in practice:
 

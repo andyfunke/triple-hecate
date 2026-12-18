@@ -7,7 +7,13 @@
     {
       "name": "triple-hecate",
       "source": "./",
-      "description": "Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion."
+      "description": "Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.",
+      "dependencies": [
+        "supergit@supergit"
+      ]
     }
+  ],
+  "allowCrossMarketplaceDependenciesOn": [
+    "supergit"
   ]
 }
