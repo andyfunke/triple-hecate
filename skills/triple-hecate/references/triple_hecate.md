@@ -1,6 +1,6 @@
 # Triple Hecate
 ## Bidirectional cascading enumeration and reduction
-Version 0.3.1 — mandatory admission and exhaustion
+Version 0.4.0 — mandatory admission and exhaustion
 
 ### 0. Invocation and hashkey activation
 
@@ -9,15 +9,7 @@ Version 0.3.1 — mandatory admission and exhaustion
 Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
 
 
-**Activate hashkeys before reasoning, including on every restart.** This applies to expansion, lowering, reduction and handoff. Sparse tier selection never switches it off.
-
-1. **Open the ledger.** For new work, capture the inputs before interpretation and initialize the registry and keyed table of contents. For continued work, load the named snapshot, registry, receipts, rulings and unresolved items. Verify the inherited references before reuse. Record missing history as a gap.
-2. **Make the work searchable.** Repeat each literal key in the ledger's table of contents, its node record and every entry referring to it. Pin the full revision. A receipt keeps its own key and names its subjects in the index. Leave the captured bytes untouched.
-3. **Carry evidence forward.** Record what each transformation retained, changed, merged or dropped, why, and where each obligation now lives. Keep counterexamples and rejected alternatives. Before acceptance, trace from the index to the selected node and its evidence, then back from each receipt to the affected judgments.
-
-Record activation in the ledger with the parent or fresh start, index locator, capture references, verification result and gaps. If hashing is unavailable, use temporary `UNHASHED` identifiers and mark integrity incomplete. Provisional work may continue. Verified acceptance requires successful checks.
-
-A pass can produce a plausible answer without this record. The next pass then has to guess whether a missing detail was deliberately removed or accidentally lost. Section 6 defines the identity scheme and lookup rules.
+Use the installed **Supergit v1** skill or read its [canonical doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md) before each pass. Supergit governs identity, revisions, receipts, correspondence and invalidation. If unavailable, mark integrity incomplete and keep results provisional. Record activation, the parent snapshot, evidence locations and gaps. Apply this in both modes and on every restart.
 
 ### 1. Purpose
 Triple Hecate governs bounded reasoning through two complementary modes: expansion establishes sufficiency; reduction establishes necessity relative to a declared preservation contract and permitted transformations. Neither implies the other. The modes share a keyed ledger, immutable receipts, dependency graph, and explicit convergence predicates. This is a methodology, not a guarantee of truth or global optimality.
@@ -153,66 +145,11 @@ Retain gate key and revision, node and parent revisions, bounded claim, actor, a
 
 The modes may alternate only as authorized in §0. Expansion may create redundancy; reduction may reveal a previously unknown obligation. A reduction that exposes a missing required predicate cannot be committed as successful reduction. If expansion is authorized, return to it. Otherwise report the gap and propose an expansion pass. A deficient contract requires a separately authorized epoch. Maintain distinct candidate and effective states. Do not allow either mode to redefine its own acceptance criteria.
 
-### 6. Hashkey doctrine — mandatory operational substrate
-Hashkeys implement demarcation, addressability, receipt correspondence, recursion and incremental reuse. They are not decorative citations, hashes of headings, or evidence of semantic correctness. Every consequential source clause, obligation, candidate, constituent, commission, receipt, encounter, predicate, evaluation, ruling, residual, relationship and snapshot MUST have a stable address and immutable revision. Fine-grained prose may be indexed by a source span rather than duplicated. Scope determines granularity; do not confuse volume of hashed text with completeness.
+### 6. Supergit integration
 
-#### Why both continuity and lookup matter
+Use the installed **Supergit v1** skill or read its [canonical doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md) before each pass. Supergit governs identity, revisions, receipts, correspondence and invalidation. If unavailable, mark integrity incomplete and keep results provisional.
 
-**Provenance and information fidelity.** Lowering changes representation. Reduction intentionally removes material. At each step, test the successor against the obligations and original receipts as well as the immediate predecessor. A paraphrase of a paraphrase can lose an exception even when each edit looks reasonable. A preserved counterexample becomes a test for the next reduction. Reuse a previous ruling only after checking its dependencies. Multiple copies of one receipt count as one source.
-
-**Search and recovery.** A reader with one key MUST be able to find the selected node and every referring entry by exact token match. The table of contents is a searchable view of the registry. It can be a small appendix or a separate machine-readable index. Keep method metadata out of the reader-facing artifact. For prose, use a keyed node record pointing to the exact artifact revision and span.
-
-Use `key@revision_sha256` in a text index or equivalent paired fields in structured data. Include the subject reference on each receipt association and the receipt reference on the corresponding node or relation. Index both directions. A text search finds candidates across history. Resolve by exact key, snapshot and revision. A renamed heading keeps its identity. A merger retains each old key with its disposition and a link to the successor.
-
-#### 6.1 Identity versus revision versus raw receipt
-Preserve the established ECTA identity convention:
-```
-identity_material = UTF8("ecta:v1|" + namespace + "|" + kind + "|" + slug)
-identity_sha256 = SHA256(identity_material)
-key = namespace + ":" + identity_sha256[0:20]
-revision_sha256 = SHA256(canonical_payload_bytes)
-receipt_sha256 = SHA256(exact_captured_bytes)
-```
-Namespace/kind use lowercase ASCII identifiers; slug uses stable lowercase ASCII slash-separated semantic tokens without whitespace or pipes. Slug does not encode current position, wording or verdict. Store full identity digest and minting tuple. On prefix collision preserve existing keys, use an unambiguous full digest for the new address, and record the event. Never overwrite. Imported keys retain their original scheme; use explicit crosswalks instead of rehashing in place. Equivalent ideas with different keys require semantic adjudication; identical bytes do not imply identical entities.
-
-Canonical payload convention: UTF-8 JSON, recursively sorted object keys, compact separators, no NaN/Infinity, no floating-point numbers (use integers in declared units or decimal strings). Declare serialization version and Unicode handling; preserve array ordering unless the schema explicitly defines a sorted set. A different canonicalization scheme must be named and cannot silently share digest equivalence. Do not hash a payload containing its own revision digest. Revisions preserve stable key and gain a new digest; revision metadata and prior reference are recorded in immutable envelopes.
-
-The raw receipt digest is independent of the parsed claim digest. Exact bytes preserve what was actually received, including errors, formatting and omissions. A transformed artifact requires a separate receipt and relationship to its input. Where a platform does not expose original bytes, record the capture representation and limitations; do not claim byte fidelity beyond the captured representation. If hashing capability is unavailable, use explicit temporary UNHASHED IDs and mark integrity incomplete; never fabricate hashes or certify full hash integrity.
-
-#### 6.2 Required registry objects
-| Object | Required content |
-|---|---|
-| Node/revision | key, full identity digest, mint tuple, revision digest, previous revision, scope, type, status, payload, provenance |
-| Receipt | key/revision, raw digest, byte length, media/encoding, capture representation, locator, commission, runner, input snapshot, capture metadata, execution status |
-| Source extraction | exact receipt revision, verified source span or structured path, extracted claim, extraction method, limitations |
-| Relation | typed source and target revision refs, justification, invalidation behavior, status |
-| Commission | parent snapshot, scope, read set, expected outputs, predicates, runner exposure, budget |
-| Evaluation | exact candidate and predicate revisions, evidence/receipt refs, positive reads, negative watches, outcome, limitations |
-| Adjudication | subject revision, disposition, evaluations, authority, rationale, replacement/coverage refs |
-| Snapshot | parent, charter, selected key-to-revision mapping, manifest, pending and effective state |
-| Residual | obligation, reason, impact, successor owner/commission, evidence needed, acceptance/failure conditions |
-
-Maintain an append-only revision store, raw receipt store, key/revision index, typed relation table, forward/reverse indexes, correspondence ledger and effective-view manifest. A revision reference is `(key, revision_sha256)`. A floating key resolves only under a named snapshot. Latest arrival does not establish effective state. A new revision is not automatically accepted. Store many historical revisions per identity.
-
-#### 6.3 Receipt capture and correspondence
-Receipt capture is a prerequisite for accepting a consequential contribution, not a post hoc reporting operation. A runner submission may contain many claims. Each claim must correspond to a verified location in its captured receipt, or be explicitly identified as an inference with pinned premises. Each commission must correspond to all returned, failed, interrupted or missing attempts. Every consequential claim receives a disposition; no disappearing work during synthesis.
-
-Maintain these directional correspondence mappings:
-- commission → attempts → raw receipts → extracted claims;
-- source/premise revisions → derived claims → evaluations → adjudications;
-- parent constituents and obligations → transformation → successor constituents and obligations;
-- accepted claims → effective artifact locations and snapshot;
-- changed revisions → reverse-dependent judgments and reopened work.
-
-Mappings may be one-to-one, one-to-many, many-to-one, or explicitly absent with reason. No orphan output may be accepted. No retained required obligation may become unmapped after reduction. No source locator may be reused across changed bytes without verification. For generated software or experimental output, additionally bind configuration, executable/input artifact digests, run outcome and output receipt; do not confuse matching fingerprints with proof of equivalent mechanisms.
-
-Receipt fidelity has three independent dimensions: byte/representation integrity (does the captured object match its digest?); attribution and execution correspondence (does it belong to this commission and inputs?); semantic fidelity (does the extracted or synthesized claim accurately represent its source?). Hashes directly support only integrity; attribution requires trusted capture metadata, semantic fidelity requires evaluation. A digest does not authenticate an author or prove a run happened. Record unknown provenance rather than laundering it through hashing.
-
-#### 6.4 Reduction accounting
-Every transformation has an explicit before/after snapshot, affected units, preserved obligations, candidate and parent costs, evaluation receipts, and adjudication. For each removed or merged constituent, retain a tombstone or alias/crosswalk with reason, old revision, surviving correspondence and affected dependencies. Elimination can have no successor constituent only when no required obligation loses coverage. Consolidation must map every preserved responsibility to its successor. Reconstruction must establish correspondence against the contract, not require one-to-one correspondence between architectures. Rejected candidates remain in the history but not the effective view.
-
-#### 6.5 Invalidation and reuse
-Judgments declare positive reads and negative search watches (e.g., a claim that no alternative was found is invalidated by a newly qualifying alternative). On a consequential change, traverse reverse typed invalidating edges and affected watches to a fixed point. Mark dependent judgments stale; reopen affected accepted, rejected, deferred and competing judgments. Preserve unrelated accepted records. If dependency closure is uncertain, broaden review or block selective certification. Reuse verdicts only when subject, predicates, relevant evidence/read/watch versions, configuration and authority remain equivalent under the declared policy. Recheck compositions after change. Registry operations are mandatory for recursive execution; an unrecorded change cannot be safely inherited.
+Apply the registry requirements to each commission, attempt, ruling and residual. For reduction, preserve the disposition of every removed constituent and test coverage against the original obligations. For expansion, trace every added claim back to evidence or explicit inference. The legacy ECTA text records historical conventions. Use Supergit for current registry operations.
 
 #### Worked lookup across two passes
 

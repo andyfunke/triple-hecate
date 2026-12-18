@@ -4,7 +4,7 @@ license: CC-BY-4.0
 description: Use for Triple Hecate, Hecate or ECTA, expansion, reduction and corpus profiles. Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.
 ---
 
-# Triple Hecate (v0.3.1)
+# Triple Hecate (v0.4.0)
 
 **Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
 
@@ -12,15 +12,7 @@ Optional corpus profiles supply domain evidence inside the tiers. Pin the select
 
 ## First action on every invocation (§0)
 
-**Activate hashkeys before reasoning, including on every restart.** This applies to expansion, lowering, reduction and handoff. Sparse tier selection never switches it off.
-
-1. **Open the ledger.** For new work, capture the inputs before interpretation and initialize the registry and keyed table of contents. For continued work, load the named snapshot, registry, receipts, rulings and unresolved items. Verify the inherited references before reuse. Record missing history as a gap.
-2. **Make the work searchable.** Repeat each literal key in the ledger's table of contents, its node record and every entry referring to it. Pin the full revision. A receipt keeps its own key and names its subjects in the index. Leave the captured bytes untouched.
-3. **Carry evidence forward.** Record what each transformation retained, changed, merged or dropped, why, and where each obligation now lives. Keep counterexamples and rejected alternatives. Before acceptance, trace from the index to the selected node and its evidence, then back from each receipt to the affected judgments.
-
-Record activation in the ledger with the parent or fresh start, index locator, capture references, verification result and gaps. If hashing is unavailable, use temporary `UNHASHED` identifiers and mark integrity incomplete. Provisional work may continue. Verified acceptance requires successful checks.
-
-Continuity lets a later reduction check the original source and every earlier counterexample. Exact search lets a new operator recover that evidence without guessing which heading or summary to trust.
+Use the installed **Supergit v1** skill or read its [canonical doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md) before each pass. Supergit governs identity, revisions, receipts, correspondence and invalidation. If unavailable, mark integrity incomplete and keep results provisional. Record activation, the parent snapshot, evidence locations and gaps. Apply this in both modes and on every restart.
 
 > And we fairies, that do run
 > By the triple Hecate's team …
@@ -50,9 +42,9 @@ Always apply §§0 and 6. Load other sections as needed. Section numbers (§) re
   - §9 convergence
   - §10 worked example
   - §11 deliverable and §11.1 output discipline
-- `references/legacy/ecta-spec.md` is the earlier ECTA specification. v0.2 inherits its §7 and §13–16 for identity, the control loop and termination. Consult it for detail that v0.2 summarizes.
+- `references/legacy/ecta-spec.md` is the earlier ECTA specification. Consult §§13–16 for the control loop and termination. Supergit supersedes §7 for current identities. Consult it for detail that v0.2 summarizes.
 - The legacy three-tier doctrine supplies the software category names and th keys. The 300 catalogue cells are optional planning addresses. Its historical tier assignments are superseded.
-- `scripts/hecate_hash.py` computes keys, revision digests and receipt digests deterministically (§6.1). Use it rather than writing digests by hand.
+- `scripts/hecate_hash.py` computes keys, revision digests and receipt digests through the optional Supergit Python package.
 
 The legacy documents describe the invariants as unordered. v0.3.0 supersedes that: they run in sequence.
 
@@ -188,7 +180,7 @@ Also report coverage and the opportunities left unexamined.
 
 ## Hard rules
 
-- **Never fabricate a hash.** Run `scripts/hecate_hash.py`. If you can't hash, use `UNHASHED` temporary IDs and mark integrity as incomplete.
+- **Never fabricate a hash.** Use the installed Supergit helper. If you can't hash, use `UNHASHED` temporary IDs and mark integrity as incomplete.
 - **A digest only proves integrity.** It does not prove authorship, that a run happened, or semantic fidelity. Record unknown provenance as unknown.
 - **No orphan output gets accepted.** No required obligation may become unmapped after a reduction. Removed or merged constituents keep a tombstone or alias, with its reason and old revision.
 - **Shortening an artifact cannot fix a support gap.** That is expansion's job (§10).

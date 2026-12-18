@@ -27,10 +27,9 @@ The [software categories](skills/triple-hecate/references/legacy/three-tier-doct
 
 ## Start every pass with the hashkey doctrine
 
-**Open or inherit the keyed ledger before reasoning.** A single pass can work without it. Recursive reduction depends on being able to recover the evidence behind each decision.
+[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). Install its skill once alongside this one. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
 
-- **Preserve meaning across passes.** A requirement becomes a design, a test or a shorter rule. Keep its original receipt, every revision, the reason for each change and the surviving obligation. A failed reduction leaves a counterexample the next pass can test. This is how the evidence grows while the artifact shrinks.
-- **Find the evidence by exact key.** Copy one key from the table of contents. Search for it to find the node and all referring entries, including receipt associations from earlier passes. Match the pinned revision to distinguish current work from history. Follow the links in reverse to see what must reopen when a source changes.
+For the optional legacy Python commands, install the shared package in your virtual environment with `python3 -m pip install -r requirements.txt`.
 
 Try searching for `demo:a3496f998d659bf8fd3e` in the [operational specification](triple_hecate.md). It connects an expiry rule to its source and a test that a proposed reduction would lose.
 
@@ -67,6 +66,8 @@ This repository is also a Claude plugin and its own marketplace. The skill is in
 **Claude Code**
 
 ```bash
+claude plugin marketplace add andyfunke/supergit
+claude plugin install supergit@supergit
 claude plugin marketplace add andyfunke/triple-hecate
 ```
 
