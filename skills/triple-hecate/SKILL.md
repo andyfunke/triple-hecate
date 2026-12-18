@@ -4,7 +4,7 @@ license: CC-BY-4.0
 description: Use for Triple Hecate, Hecate or ECTA, expansion, reduction and corpus profiles. Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.
 ---
 
-# Triple Hecate (v0.4.0)
+# Triple Hecate (v0.4.1)
 
 **Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
 

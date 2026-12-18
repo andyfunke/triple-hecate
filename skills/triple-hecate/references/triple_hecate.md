@@ -1,6 +1,6 @@
 # Triple Hecate
 ## Bidirectional cascading enumeration and reduction
-Version 0.4.0 — mandatory admission and exhaustion
+Version 0.4.1 — mandatory admission and exhaustion
 
 ### 0. Invocation and hashkey activation
 

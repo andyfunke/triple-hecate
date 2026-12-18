@@ -1,7 +1,7 @@
 {
   "name": "triple-hecate",
   "displayName": "Triple Hecate",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.",
   "author": {
     "name": "andyfunke",
@@ -20,6 +20,10 @@
     "receipts"
   ],
   "dependencies": [
-    "supergit@supergit"
+    {
+      "name": "supergit",
+      "version": "^1.1.0",
+      "marketplace": "supergit"
+    }
   ]
 }
