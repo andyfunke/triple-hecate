@@ -69,25 +69,23 @@ This repository is also a Claude plugin and its own marketplace. The skill is in
 claude plugin install triple-hecate --marketplace andyfunke/supergit
 ```
 
-This installs Supergit if missing and shares it across both consumers in the same scope. For an existing `triple-hecate@triple-hecate` installation, keep that plugin ID. Register `andyfunke/supergit` with `claude plugin marketplace add`, refresh the original marketplace and rerun the original install command. Avoid enabling two copies of the consumer.
-
-**Codex project** · Run from the project root to install missing skills and maintain `skills-lock.json`.
+Enable **Auto-update** once in `/plugin → Marketplaces → supergit` for background updates. For an immediate native update, refresh the catalog and update this plugin.
 
 ```sh
-npx --yes github:andyfunke/supergit triple-hecate
+claude plugin marketplace update supergit
+claude plugin update triple-hecate@supergit
 ```
 
-**Update with Supergit** · Choose the command for your installation. The updater checks for the newest stable release compatible with both installed consumers. This release accepts Supergit 1.1.0 through the rest of 1.x.
+**Codex marketplace**
 
 ```sh
-# Codex project
-npx --yes github:andyfunke/supergit triple-hecate --update
-
-# Claude Code
-npx --yes github:andyfunke/supergit triple-hecate --update --claude
+codex plugin marketplace add andyfunke/supergit
+codex plugin add triple-hecate@supergit
 ```
 
-Use Node 20+ and Git. Restart Claude Code after updating. A plain consumer-only update can leave Supergit behind. See [how paired updates work](https://github.com/andyfunke/supergit#update-a-dependent-skill).
+For subsequent updates, run `codex plugin marketplace upgrade supergit`.
+
+Each native package includes compatible Supergit files. Restart the client after updating. If you installed `triple-hecate@triple-hecate` or used a project-local installer, see the [one-time migration instructions](https://github.com/andyfunke/supergit#update-a-dependent-skill).
 
 **claude.ai and the Claude desktop app**
 
