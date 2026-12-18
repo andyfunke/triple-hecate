@@ -37,7 +37,7 @@ Capture before interpretation. Verify the index in both directions before accept
 
 ## The algorithm
 
-Five invariants govern every execution: **demarcation, decomposition, enumeration, recursion and convergence.**
+Five invariants govern every execution: **decomposition, enumeration, recursion, demarcation and convergence.**
 
 Triple Hecate operates in two complementary modes:
 
