@@ -1,131 +1,109 @@
 # Triple Hecate
 
-> And we fairies, that do run  
-> By the triple Hecate’s team  
-> From the presence of the sun,  
-> Following darkness like a dream.
->
-> — William Shakespeare, *A Midsummer Night’s Dream*, Act V
+Triple Hecate is a method for examining and revising a bounded artifact so that every claim is either necessary or sufficient under an explicit charter. It does this by running five invariants in sequence, then applying one of two operators—amplification (expansion) or attenuation (reduction)—to the enumeration those invariants produce.
 
-**Give Triple Hecate a draft and ask what is missing.** It can also simplify the draft when you specify what must survive and what should get cheaper.
+The five invariants are mandatory and ordered. Each consumes the output of the previous one on the same artifact:
 
-[Quick manual](MAN.md) · [Full specification](triple_hecate.md) · [Lower a specification with Trismegistus](https://github.com/andyfunke/trismegistus)
+1. **Decomposition** divides the artifact into obligations, units, interfaces and dependencies at the granularity required for evaluation.
+2. **Enumeration** accounts for every relevant alternative, work item, predicate and unresolved obligation inside that decomposition, and justifies every exclusion.
+3. **Recursion** re-applies the sequence only to the parts whose findings, assumptions, evidence or dependencies have changed; unaffected accepted work is inherited.
+4. **Demarcation** uses the recursive findings to draw the boundary between what falls inside the charter and what is excluded or unresolved.
+5. **Convergence** evaluates the declared acceptance predicates, stop conditions and residuals. Activity, agreement or an empty queue do not count as convergence.
 
-> Triple Hecate this project brief.
+The product is one progressively refined artifact, not five separate answers. The invariants are never posed or reported as independent questions.
 
-**Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
+## Amplifying and Attenuating Operators
 
-Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
+The two operators act on the enumeration produced by the invariants. They are complementary and neither implies the other.
 
-## Make it specific to your corpus
+**Amplification (Expansion)** establishes sufficiency. It enumerates what is missing, then adds the research, inference, interpolation, evaluation, adjudication or synthesis required to close the gap. Default mode. Run all three tiers.
 
-The [software categories](skills/triple-hecate/references/legacy/three-tier-doctrine.md) are optional. Adapt them to the material under review.
+**Attenuation (Reduction / Contraction)** establishes necessity relative to a frozen preservation contract and a declared cost ordering. It enumerates admissible removals, consolidations and reconstructions, then applies only those that strictly improve cost while satisfying every preservation predicate. Requires explicit authorization. If no meaningful cost criterion exists, the reduction is blocked.
 
-> Expand this manuscript corpus, then contract redundant checks while preserving source distinctions. Name the profile Folios.
+Both operators re-enter the five invariants. Expansion may create redundancy; reduction may expose a previously unknown obligation. A reduction that reveals a missing required predicate cannot be committed as successful reduction; the gap must be reported or an expansion pass authorized.
 
-[Build a corpus profile](triple_hecate.md#21-build-a-profile-for-your-corpus).
+### Three tiers in each mode
 
-## Start every pass with the hashkey doctrine
+| Tier | Expansion | Reduction |
+|------|-----------|-----------|
+| T1 | Five invariants (sequential pipeline) | Cascading reductive operations (R1 Elimination → R2 Consolidation → R3 Reconstruction), governed by the invariants |
+| T2 | Six inference layers (Research, Logical inference, Interpolation, Evaluation, Adjudication, Synthesis); activate only those that change the result | Same five invariants, applied to the candidate under the preservation and cost criteria |
+| T3 | Six judgments + exhaustion (mandatory admission) | Same six judgments + preservation + strict cost improvement + exhaustion |
 
-[Supergit](https://github.com/andyfunke/supergit) owns the [hashkey doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md). The installers below bring in Supergit automatically. In a chat, supply the doctrine alongside the operator specification. Marketplace use includes Supergit’s own scripts.
+Activation is sparse. Most cells on most units are excluded. Uniform traversal of every layer and domain is treated as an activation defect.
 
-For the optional legacy Python commands, install the shared package in your virtual environment with `python3 -m pip install -r requirements.txt`.
+## Six Judgments (Tier 3)
 
-Try searching for `demo:a3496f998d659bf8fd3e` in the [operational specification](triple_hecate.md). It connects an expiry rule to its source and a test that a proposed reduction would lose.
+Applied separately to each consequential claim, then joined at compatible revisions. Gate states: OPEN, PASS, FAIL, MISSING_EVIDENCE, STALE. Six current PASSes are required before admission. No averaging.
 
-Capture before interpretation. Verify the index in both directions before accepting changes. Hashes establish integrity relative to a recorded digest. Check meaning separately. Without verified hashing, mark temporary identities `UNHASHED` and the result provisional.
+- **G1 Necessity**: name the parent obligation and what removal or substitution breaks. Challenge unnecessary restrictions. Apply the nullity test.
+- **G2 Sufficiency**: demonstrate a reachable positive at the real consumer; record expected, observed and forbidden effects. Universal claims require proof or exhaustive coverage.
+- **G3 Discrimination**: hold the easy proxy fixed while changing a decisive premise (and an irrelevant detail). Record the first divergence and require the correct effect in both directions.
+- **G4 Composition**: exercise producer and consumer together. Check actual identity, scope, revision, order, multiplicity, authority and effects. A local pass that violates the joint promise fails.
+- **G5 Reconstruction**: start from the observed effect and recover parent, scope, supporting and opposed inputs, rule, excluded alternatives and state change. Replay the decisive step independently. A label, hash or count cannot substitute for the premise.
+- **G6 Closure**: follow changed facts and watched absences through shared readers and rejected alternatives. Recheck affected results and an unaffected control. Account for residuals and exhaustion.
 
-## The algorithm
+**Nullity** (continuous in both modes): remove a proposition if and only if its absence changes no permissible interpretation, observable behavior, constraint, provenance obligation or dependent judgment. Record a tombstone. Missing evidence or ambiguity never proves nullity. Safety constraints, exceptions, scope boundaries and deliberate repetition with independent use are protected.
 
-Five invariants govern every execution: **decomposition, enumeration, recursion, demarcation and convergence.**
+**Exhaustion**: reconcile expected and observed identities in both directions (including duplicates, missing items, exclusions and their proofs). Recheck affected consumers until a complete pass changes nothing material. A bounded claim must name its domain and unproved remainder.
 
-Triple Hecate operates in two complementary modes:
+## Dataflow
 
-| Expansion | Reduction |
-|---|---|
-| Identify what is missing. | Identify what is unnecessary. |
-| Research, infer, interpolate, evaluate, adjudicate and synthesize. | Eliminate, consolidate and reconstruct. |
-| Establish sufficiency. | Establish necessity within declared bounds. |
+```
+Charter (frozen)
+    ↓
+Hashkey / Supergit activation (identity, receipts, correspondence)
+    ↓
+Five invariants (sequential pipeline on one artifact)
+    Decomposition → Enumeration → Recursion → Demarcation → Convergence
+    ↓
+Operator selection
+    ├─ Amplification: enumerate missing obligations → six inference layers → six judgments
+    └─ Attenuation: enumerate admissible reductions → R1/R2/R3 under preservation + cost → six judgments
+    ↓
+Commit gates (all must hold)
+    → effective snapshot or residual
+    ↓
+Reopen reverse dependencies; repeat on remaining justified gap
+```
 
-Apply G1 Necessity, G2 Sufficiency, G3 Discrimination, G4 Composition, G5 Reconstruction and G6 Closure separately. Gate states are OPEN (untouched), PASS (established), FAIL (refuted), MISSING_EVIDENCE (examined but insufficiently supported) and STALE (lost currency). Require six current passes on one bounded claim. Preserve failed attempts and reopen affected consumers. NULLIFIED is a disposition after demonstrated absence of consequential meaning. Preserve a tombstone. Missing evidence or ambiguity never proves nullity. Contraction also requires preservation and strict cost improvement.
+Receipts are captured as immutable hashes before any synthesis or editing. Correspondence is checked in both directions. A change to a premise invalidates prior PASS, FAIL and MISSING_EVIDENCE judgments.
 
-## How to use the specification
+## Usage
 
-Download [triple_hecate.md](triple_hecate.md), the operational specification.
+Default is expansion. Ask for contraction only with an explicit preservation target and cost ordering.
 
-- Paste it into a chat or upload it alongside the task.
-- Add it to a Claude or ChatGPT project's reference files.
-- Save it in a repository and reference it from `CLAUDE.md` or `AGENTS.md`.
-- Install it as a Claude plugin or skill (see below).
-- Execute it manually.
+Examples:
 
-### Install as a Claude plugin
+- “Apply Triple Hecate to this brief. Expand only.”
+- “Authorize reduction. Preserve all source distinctions and the expiry rule. Cost is total number of checks.”
+- “Expand into a sufficient specification, then reduce unnecessary complexity without losing requirements.”
 
-This repository is also a Claude plugin and its own marketplace. The skill is in [`skills/triple-hecate/`](skills/triple-hecate/SKILL.md).
+To review tests before implementation changes, hand the intended behavior and unresolved distinctions to Trismegistus for Testgen. Triple Hecate examines the resulting suite and returns defects.
+
+Optional corpus profiles supply domain evidence inside the tiers. They cannot disable a tier, supply silent authority, or replace a required judgment. Pin the selected revision.
+
+## Installation
+
+Depends on [Supergit](https://github.com/andyfunke/supergit) for identity, receipts and correspondence. Restart the client after install or update.
 
 **Claude Code**
-
-```bash
+```sh
 claude plugin install triple-hecate --marketplace andyfunke/supergit
 ```
 
-Enable **Auto-update** once in `/plugin → Marketplaces → supergit` for background updates. For an immediate native update, refresh the catalog and update this plugin.
-
-```sh
-claude plugin marketplace update supergit
-claude plugin update triple-hecate@supergit
-```
-
-**Codex marketplace**
-
+**Codex**
 ```sh
 codex plugin marketplace add andyfunke/supergit
 codex plugin add triple-hecate@supergit
 ```
 
-For subsequent updates, run `codex plugin marketplace upgrade supergit`.
-
-Each native package includes compatible Supergit files. Restart the client after updating. If you installed `triple-hecate@triple-hecate` or used a project-local installer, see the [one-time migration instructions](https://github.com/andyfunke/supergit#update-a-dependent-skill).
-
-**claude.ai and the Claude desktop app**
-
-Go to **Customize → Plugins → Add → Add marketplace** and enter `andyfunke/supergit`, then select Triple Hecate.
-
-The skill bundles a copy of this specification. It adds two rules that matter in practice:
-
-- The tiers are a checklist for reasoning, not the outline of the output.
-- Activation is sparse: exclusions are the normal case.
-
-## Expansion and contraction
-
-Run Triple Hecate multiple times, using the previous artifact and registry as the starting point. Invoke expansion or reduction independently, or alternate between them to tune the result. Expand for greater coverage, depth or specificity; contract for concision, simplicity or lower cost without sacrificing required content or correctness.
-
-Specify the desired mode, scope and stopping conditions for each pass. For example:
-
-- “Apply Triple Hecate to this prompt. Expand only.”
-- “Apply Triple Hecate to this artifact. Reduce only.”
-- “Expand into a sufficient specification, then reduce unnecessary complexity without losing requirements.”
-
-Preserve receipts, identities and prior adjudications; reopen affected work rather than restarting.
-
-## Convergence
-
-A run terminates when the declared acceptance conditions have been satisfied, justified work has been exhausted within scope, or a blocker or execution bound has been reached. These are distinct outcomes. Agreement, repeated activity and an exhausted budget do not establish correctness.
-
-The result is an artifact, its evidence and correspondence records, and an explicit account of what remains unresolved.
-
-Triple Hecate does not guarantee truth, global minimality or universal convergence. Its purpose is to make the obligations of reasoning explicit, traceable and recursively actionable.
-
-## Working with Trismegistus
-
-[Trismegistus](https://github.com/andyfunke/trismegistus) owns Testgen and bidirectional lowering. Triple Hecate examines coverage and repairs specification defects. Each operator works independently.
+**Other loaders**  
+Attach `triple_hecate.md` and the Supergit doctrine alongside the artifact. If the client loads `SKILL.md`, copy the entire `skills/triple-hecate` directory.
 
 ## Specification
 
-[Operational doctrine — expansion, reduction, hashing and execution](triple_hecate.md)
+Operational doctrine: [`triple_hecate.md`](triple_hecate.md)  
+Quick manual: [`MAN.md`](MAN.md)
 
-[Shakespeare reference — Folger Shakespeare Library](https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/read/)
-
-## Licence
-
-[CC BY 4.0](LICENSE): free to share and adapt, with attribution to andyfunke.
+The method makes the obligations of reasoning explicit, traceable and recursively actionable. It does not guarantee truth, global minimality or universal convergence.
