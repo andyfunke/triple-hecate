@@ -15,8 +15,8 @@ class InvariantOrder(unittest.TestCase):
         self.assertEqual(names, ORDER)
 
     def test_readme(self):
-        paragraph = (ROOT / "README.md").read_text().split("Five invariants govern")[1].split("**")[1]
-        self.check_sequence(paragraph)
+        steps = (ROOT / "README.md").read_text().split("The five invariants are mandatory and ordered")[1].split("\n\n")[1]
+        self.check_sequence(" ".join(re.findall(r"^\d+\. \*\*(\w+)\*\*", steps, re.M)))
 
     def test_specifications(self):
         for path in (ROOT / "triple_hecate.md", SKILL / "references/triple_hecate.md"):
