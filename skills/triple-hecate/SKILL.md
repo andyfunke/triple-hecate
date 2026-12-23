@@ -10,6 +10,10 @@ description: Use for Triple Hecate, Hecate or ECTA, expansion, reduction and cor
 
 Optional corpus profiles supply domain evidence inside the tiers. Pin the selected profile and distinguish deriving one from applying it. No profile can turn off a tier, silently supply new authority or replace a required judgment.
 
+## Inside a build constellation
+
+When Horus runs a build, this section overrides the defaults above. Hecate is called only in Testgen: one capped enumeration for each feature, and one for the root tests, to list the cases those tests must cover. Do not reduce, repeat, converge or judge that list. Do not call Hecate in build, healing or any other step that acts on one fixed thing.
+
 ## First action on every invocation (§0)
 
 Use the installed **Supergit v1** skill or read its [canonical doctrine](https://github.com/andyfunke/supergit/blob/main/skills/supergit/references/doctrine.md) before each pass. Supergit governs identity, revisions, receipts, correspondence and invalidation. If unavailable, mark integrity incomplete and keep results provisional. Record activation, the parent snapshot, evidence locations and gaps. Apply this in both modes and on every restart.
