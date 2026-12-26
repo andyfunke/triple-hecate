@@ -101,6 +101,13 @@ codex plugin add triple-hecate@supergit
 **Other loaders**  
 Attach `triple_hecate.md` and the Supergit doctrine alongside the artifact. If the client loads `SKILL.md`, copy the entire `skills/triple-hecate` directory.
 
+## Interoperation
+
+- [Janus](https://github.com/andyfunke/janus) receives rival interpretations or a proposed reduction and its protected distinctions. Janus returns live alternatives, counterexamples and shared consequences. Recheck exclusions and their dependencies at the current revision.
+- Daedalus, the architecture skill, receives a specific obstruction, parent duty and preservation conditions. It returns a proposed alteration, predicted local change, downstream use and adverse case. Apply Tier 3 separately to the consequential nodes and joins. Keep unobserved recipient effects open for investigation.
+
+Superlativity asks whether a reasonable candidate moves in the intended direction from the present position. A person or a model may supply it. Relative direction suffices for proposal. Admission of a reduction still requires demonstrated improvement under the charter and preservation of its obligations.
+
 ## Specification
 
 Operational doctrine: [`triple_hecate.md`](triple_hecate.md)  
