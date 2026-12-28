@@ -219,3 +219,9 @@ Superlativity asks whether a reasonable candidate moves in the intended directio
 
 ## CC-01.1 · Convergence recovery
 On a convergence intervention return the smallest recovered distinction, retained alternatives and affected scope to Horus for the saved crossing. Preserve the exact caller, attempt, evidence and program.
+
+## Incremental admission of finite products
+
+For a frozen, authorized finite profile use `scripts/admission.py` with Supergit on the Python path. Call `enumerate_profile(axes, exclude, inactive)` with ordered lists of unique strings by axis, named exclusions and optional inactivity rules by axis. For example `{"delivery without dispatch": {"dispatch": ["absent"], "claim": ["that dispatch delivered"]}}` cuts only complete matches of those premises. Bind their scope and supporting evidence before use. An unassigned operand cannot defeat a branch.
+
+Only under authorized contraction, supply inactivity rules for dimensions proved irrelevant to every remaining outcome under those premises. Omitted dimensions range over their full domains. Preserve the returned profile, revision, weighted cuts and survivors with the source receipt. Recompute on a changed premise. Compare against exhaustive small controls including late distinctions before reuse. The partition accounts for combinations, it cannot establish the truth of a rule or certify the product.
