@@ -1,10 +1,24 @@
 ---
 name: triple-hecate
 license: CC-BY-4.0
-description: Use for Triple Hecate, Hecate or ECTA, expansion, reduction and corpus profiles. Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.
+description: Use for Triple Hecate, Hecate or ECTA, standalone non-sieved Recompose, expansion, reduction and corpus profiles. Run all three tiers for expansion or authorized reduction. Check six judgments, nullify empty propositions with evidence and verify exhaustion.
 ---
 
 # Triple Hecate (v0.5.0)
+
+## Standalone operation
+
+**Dispatch before activation.** “Hecate, recompose”, “Hecate recompose”, “Triple Hecate RECOMPOSE” and an explicit request to run Recompose within Hecate invoke the standalone operation below. Match intent regardless of punctuation or case. Quoted examples, discussion of the operation and ordinary composition checks inside a mode do not invoke it.
+
+**RECOMPOSE — standalone, non-sieved.** Take the designated material as the working set. Demarcate by feature. Rebuild it as one coherent, self-contained artifact for its intended recipient, as if they must use it in one shot without the originating conversation. Begin with the intended finished result, locate context by relationships and trace forward from the available material and backward from that result. Put each part where it is consumed. Rehearse the whole as you assemble it. When a join fails, look within the supplied material for the missing relationship.
+
+Preserve every substantive contribution, alternative, qualification and source distinction. Group repetition without losing meaning. Retain incompatible accounts side by side unless the supplied evidence resolves them. Expose material gaps where they matter. Never invent a resolution, discard a minority position or promote a proposal into a fact. Keep the user's requested form and voice. For a handoff, make prerequisites, dependencies, recipients and remaining decisions intelligible. For other forms, let the intended artifact determine its shape.
+
+Return the recomposed artifact directly. Stop there. No default expansion, Cartesian enumeration, reduction, ranking, sieve, nullification, hashkey activation, admission tiers, ledger, receipts or convergence certification apply to this operation. It grants no authority to edit, publish or execute anything beyond the user's commission.
+
+If the user explicitly chains operations, honor their order. Run the normal protocol only for each separately requested governed pass, with its existing authorization requirements. A gap found during Recompose never triggers another pass by itself. Plain Hecate still defaults to EXPAND. All remaining protocol requirements in this document apply to the two governed modes only.
+
+## Governed modes
 
 **Default to EXPAND. Run all three tiers in each selected mode.** Activate hashkeys first. CONTRACT (REDUCE) still requires explicit authorization. Run the five invariants in sequence. Expansion assesses all six inference layers and selects relevant operations. Reduction applies the authorized transformations under its preservation contract. Tier 3 always governs admission and exhaustion, including on prose. Record all three outcomes even when work is blocked.
 
